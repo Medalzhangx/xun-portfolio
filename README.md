@@ -1,2 +1,33 @@
-# xun-portfolio
-XUN'S PORTFOLIO — 数字媒体艺术个人作品集
+# 勋的作品集
+
+网站地址：<https://zyx20050706-commits.github.io/xun-portfolio/>
+
+这是个人作品集的 GitHub Pages 源仓库。保留首页手绘动画、作品分类与详情、简历、联系方式、PDF 和全部作品视频。仓库采用静态网页，网站运行时无需后端或数据库。
+
+## 目录
+
+- `site/`：较小的网页、脚本、样式、图片、字体和 PDF 原文件。
+- `source-chunks/`：大文件按原始字节分块保存，默认每块 2 MiB；不改变或重新编码媒体。
+- `source-manifest.json`：所有最终文件及分块的路径、大小、SHA-256 和 Git blob SHA。
+- `tools/build_site.py`：仅使用 Python 标准库，校验并重建完整网站。
+- `.github/workflows/pages.yml`：提交到 `main` 后，自动构建并发布。
+
+GitHub Actions 仅将构建后的 `_site` 上传为 Pages 内容，不会将源清单、分块或构建脚本公开为网站文件。构建会逐块验证、顺序拼接、核对整文件摘要，并验证原网页自带的全部 `SHA256SUMS`。任何校验失败都会终止发布。
+
+## 本地构建
+
+需要 Python 3.11 或以上版本，无第三方依赖。在仓库根目录运行：
+
+```bash
+python3 -B tools/build_site.py
+```
+
+默认构建目录必须不存在，脚本拒绝覆盖已有 `_site`。重新构建前，可将旧目录另存或删除。GitHub Pages 的正式项目路径为 `/xun-portfolio/`，本地预览服务器也需要提供相同的 URL 前缀。
+
+## 更新与发布
+
+网站更新后，从完整且经过校验的静态导出重新生成此仓库快照，并一起提交 `site/`、`source-chunks/`、源清单和构建工具。不要手动修改分块或仅替换一部分清单。分块大小由制作工具的 `--chunk-size` 参数控制，单位为原始字节，默认 `2097152`。
+
+在 GitHub 仓库 Settings → Pages 中选择 **GitHub Actions**。推送 `main`，或在 Actions 页面手动运行部署工作流。工作流使用官方 `actions/checkout@v4`、`configure-pages@v5`、`upload-pages-artifact@v3` 和 `deploy-pages@v5`。只发布本仓库作品集，不修改现有的个人根站点。
+
+网页的 canonical、Open Graph、站点地图及所有资源已适配项目路径。发布后需在正式地址核对手机布局、手绘动画、视频播放与拖动、作品筛选和详情返回。源提交与原始导出信息可见 `source-manifest.json` 的 `source_metadata`。
