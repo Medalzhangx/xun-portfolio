@@ -61,7 +61,18 @@ jobs:
                   status, headers, body = get(route)
                   assert status == 200 and 'text/html' in headers.get('Content-Type', ''), route
                   assert prefix + b'boot.js' in body, 'Incorrect project page: ' + route
+                  if route == '':
+                      assert b'data-one-page' in body and body.count(b'data-site-section') == 4, 'Continuous primary sections'
+                      for section in ('home', 'resume', 'works', 'contact'):
+                          assert prefix + ('#' + section).encode() in body, 'Missing section link: ' + section
+                      assert '欢迎聊聊'.encode() not in body, 'Outdated contact copy'
+                  if route in ('works/', 'resume/', 'contact/'):
+                      assert b'data-section-redirect' in body, 'Missing legacy redirect: ' + route
                   print('PASS public page', route or '/')
+              for filename in ('navigation.js', 'section-redirect.js', 'sections.css', 'interface.css'):
+                  status, headers, body = get(filename)
+                  assert status == 200 and len(body) > 100, 'Missing interface file: ' + filename
+                  print('PASS interface file', filename)
               for name in videos:
                   status, headers, body = get('assets/videos/' + name + '.mp4', {'Range': 'bytes=0-1023'}, 2048)
                   assert status == 206 and headers.get('Content-Range', '').startswith('bytes 0-1023/'), name

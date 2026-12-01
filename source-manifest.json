@@ -1,16 +1,16 @@
 {
   "format": 1,
   "chunk_size": 2097152,
-  "prepared_at_utc": "2026-11-30T19:10:05+00:00",
+  "prepared_at_utc": "2026-12-01T11:32:02+00:00",
   "source_metadata": {
     "project": "XUN Portfolio",
-    "source_commit": "426782b7e61749ab0c18ed0912bbfbf187261616",
-    "exported_at_utc": "2026-11-30T18:54:53+00:00",
+    "source_commit": "b5d3f1a072ea847c2698a71ecc21459d9341bf30",
+    "exported_at_utc": "2026-12-01T11:31:08+00:00",
     "origin": "https://zyx20050706-commits.github.io",
     "base_path": "/xun-portfolio/",
     "site_url": "https://zyx20050706-commits.github.io/xun-portfolio/",
-    "frontend_files": 132,
-    "frontend_bytes": 181973204,
+    "frontend_files": 136,
+    "frontend_bytes": 182001945,
     "html_files": 16,
     "work_videos": 8,
     "all_mp4_files": 10,
@@ -29,25 +29,25 @@
     },
     {
       "path": "404.html",
-      "size": 2557,
-      "sha256": "1c58f6a4849bc29c288172ac0da6f50ba177b708808735e21fd7c9466bc7d2a2",
-      "git_blob_sha": "e687950cb897fce3c6aa24f83d53f68dd7855fb0",
+      "size": 2871,
+      "sha256": "ffc44edeffd4d605973f3f7a4d9efd328c3fe052082431b8bd0bb76ec3698b19",
+      "git_blob_sha": "b890c04fecb6a0b619b75e19ccf9ee946aec956d",
       "storage": "file",
       "source": "site/404.html"
     },
     {
       "path": "SHA256SUMS",
-      "size": 12401,
-      "sha256": "96e7ce4eff489701eb4b1020c4da646b5a82675285a0431db7efe72cf4c08ce9",
-      "git_blob_sha": "364581cbfbad33766471eb6199166e00f4d9a56d",
+      "size": 12726,
+      "sha256": "cdc1e3d3801f21ffa326bd84ca608e1d811e4e660f1ee8e06bb2acc1c8b264a1",
+      "git_blob_sha": "7e5a3824a00962efbab0d1f183eef4d569fa698d",
       "storage": "file",
       "source": "site/SHA256SUMS"
     },
     {
       "path": "app.js",
-      "size": 7597,
-      "sha256": "156d8b1ba7189abb8f2888ff4f6559fcaf38a1f9b08fd6ec0e3458cbb15c72ae",
-      "git_blob_sha": "f08aac721040b0bf3df18482149ffd6e9606cf82",
+      "size": 8705,
+      "sha256": "c15eca1df4081d004209091b7d9a701ca6a13bca9e69495524cdbbb6679d938a",
+      "git_blob_sha": "31775b3a88b4773775d01d588fc61f1671a3b10e",
       "storage": "file",
       "source": "site/app.js"
     },
@@ -1435,25 +1435,25 @@
     },
     {
       "path": "boot.js",
-      "size": 4808,
-      "sha256": "1446776ef18c22e7db9a320244773c72653e63dc7d7a7fa9a1bb0a9514692a8c",
-      "git_blob_sha": "87c82cb92f56d13876c1987212cbcf4d0ac69b63",
+      "size": 4770,
+      "sha256": "2adfaed3b570c31eed6fe00f54b6a4b3f4367d2ac6b3d848e3fb27d593959c37",
+      "git_blob_sha": "1e0e0e725709ecee5827953c511c5c31510fe92b",
       "storage": "file",
       "source": "site/boot.js"
     },
     {
       "path": "contact/index.html",
-      "size": 3277,
-      "sha256": "2392b020e13e12e97b6db0dea66b98c0eda924b61904566eeb11d0d2a4abc7ab",
-      "git_blob_sha": "7b2207d7db778eccdd107b67888ba1e17e324e34",
+      "size": 2965,
+      "sha256": "160150c21123bc021313e8c06bb5538649c185a0a12719739b8d5eacd1b3f06f",
+      "git_blob_sha": "70720ee4f939435d270b7712417b7d3438091fa7",
       "storage": "file",
       "source": "site/contact/index.html"
     },
     {
       "path": "deployment-meta.json",
       "size": 464,
-      "sha256": "e240f1e61a6b3deb1ea96e891be3e8772a29062e53bbbafe167ddef9072dbed9",
-      "git_blob_sha": "96dc484c7a9342f900ec261b5fa2cf7f3ff5ab0a",
+      "sha256": "78f34be0bfa4dd0379ab26ae65319839c230099e4aeffd36b42754f5720af01c",
+      "git_blob_sha": "ccde25ec53d5d94db8ec08326b6b94e866ca40a4",
       "storage": "file",
       "source": "site/deployment-meta.json"
     },
@@ -1467,11 +1467,19 @@
     },
     {
       "path": "index.html",
-      "size": 3168,
-      "sha256": "2aab0e6bdff284e07986183e1bad26eb2e0664bec18151601d90626782f25735",
-      "git_blob_sha": "fb170a9f9d040b53409c58b36e2f329b14316eec",
+      "size": 20006,
+      "sha256": "2b8e1042e836028130438a525f741fa7401148351b90cc0bc26f287c0a2073ba",
+      "git_blob_sha": "927ac6730f312dfca843e6f35e7d08914a984dab",
       "storage": "file",
       "source": "site/index.html"
+    },
+    {
+      "path": "interface.css",
+      "size": 13495,
+      "sha256": "d4ed0e4b170dd3904fe1d09efce768e9b0b1cc39aab4a0d600fb84ec48e2d3d0",
+      "git_blob_sha": "24f8e8bc027c00d43f3171f742836d5cd11ed53d",
+      "storage": "file",
+      "source": "site/interface.css"
     },
     {
       "path": "motion.css",
@@ -1483,17 +1491,25 @@
     },
     {
       "path": "motion.js",
-      "size": 7520,
-      "sha256": "70cbc6e8c29aba362817c4d9a84b57867897bfd2e4c0bdefb7cf0474e7efad19",
-      "git_blob_sha": "faedc6fcf6c0c08a395156a39fe2d443bc84aa58",
+      "size": 7604,
+      "sha256": "3185065c6ed8bafdde6b16593065a476e5aea02350281df16b5d596ba7df408f",
+      "git_blob_sha": "0b6596f26aefe5db3c7c2200cab20202647b5208",
       "storage": "file",
       "source": "site/motion.js"
     },
     {
+      "path": "navigation.js",
+      "size": 2300,
+      "sha256": "822609a284f37d8587021fbcdcc31af497d56a8c9a3b03d4bd0fe1caf79c778d",
+      "git_blob_sha": "1c358381e2006e343a26d6e8801e9aa84a1bb2dd",
+      "storage": "file",
+      "source": "site/navigation.js"
+    },
+    {
       "path": "resume/index.html",
-      "size": 7795,
-      "sha256": "38be9279a4db49ee416d914418e06a8864ee43115899e9d74d0d853666c94f38",
-      "git_blob_sha": "30adca983bb2e31764fb4e22c0c120cb5d90353f",
+      "size": 2970,
+      "sha256": "bc822978e0cb8ef57884b293c0a1cd2af2bb2967cb8ae74826775e183d6cbbc2",
+      "git_blob_sha": "922311547a7bd1a48615dc80824bcd6b37718a95",
       "storage": "file",
       "source": "site/resume/index.html"
     },
@@ -1506,6 +1522,22 @@
       "source": "site/robots.txt"
     },
     {
+      "path": "section-redirect.js",
+      "size": 294,
+      "sha256": "6b520a30e48b8fc9c519402413ab0dcb322c247860e9066c9c216314484fd8d5",
+      "git_blob_sha": "c489a1fa4cc03dc79e3c67c95732a2e41b29d054",
+      "storage": "file",
+      "source": "site/section-redirect.js"
+    },
+    {
+      "path": "sections.css",
+      "size": 5534,
+      "sha256": "2d140a6f983ff32f944a2705f4c6d8b2831fff57e5327438b8115ac00b783519",
+      "git_blob_sha": "3f6d63d89f34ba776e059292bacd97ea8dc50f94",
+      "storage": "file",
+      "source": "site/sections.css"
+    },
+    {
       "path": "sitemap.xml",
       "size": 1533,
       "sha256": "a9b2e4316de3cd3a64344a581b9446a3a327ff346e3333bc35ef1c5ca78ada36",
@@ -1515,105 +1547,105 @@
     },
     {
       "path": "styles.css",
-      "size": 27949,
-      "sha256": "399e1d9e7768c944d830cfce2ac7ad12c3bdd6a3e6694923c020d2214c990ebf",
-      "git_blob_sha": "a70df7da60680247c1c7dab46aa344e4a23869cb",
+      "size": 27893,
+      "sha256": "fbede566343367ef274b30d479883e91092aa8a0015e8df931bb81229506bf48",
+      "git_blob_sha": "43ded1eec84f0389eee2777aa626829925f435ff",
       "storage": "file",
       "source": "site/styles.css"
     },
     {
       "path": "works/aesthetic/index.html",
-      "size": 8103,
-      "sha256": "518dc187a27e814b3362a50c7f53990868300e876cc356737a0cf0dfd5bdde6d",
-      "git_blob_sha": "4b87f2f6876f8905fcb141aa782ce3277f96575f",
+      "size": 8419,
+      "sha256": "88f6b6469cffc624a66bd741b5d4ed2f824a3c506cfbcf8d4b79109b5b6ca1d1",
+      "git_blob_sha": "7f1ae934306c3c7f2e0179f159b636763a2e91ef",
       "storage": "file",
       "source": "site/works/aesthetic/index.html"
     },
     {
       "path": "works/farm/index.html",
-      "size": 8343,
-      "sha256": "78e53a0f5727a7cda520e50bf985bdaf52e4ea707f6a1d502975abb7a5bdb256",
-      "git_blob_sha": "d5d8d6c796f23aba004a9a2a2dbd3fc77083cf06",
+      "size": 8659,
+      "sha256": "bebc5163d4fabf725bd6fa2006e9d362bf58bc75500ffc7187aff928d92aaafb",
+      "git_blob_sha": "511b002cc2822284165e823a496f1d3ee4c01725",
       "storage": "file",
       "source": "site/works/farm/index.html"
     },
     {
       "path": "works/fish/index.html",
-      "size": 8389,
-      "sha256": "ed112cc5ddf1a8951c8bd1f3302d9a9c5f5ccfe6982c2d09f372adcca43370df",
-      "git_blob_sha": "e5dbdeb7f8480c9ca326e68dde06c7e90e5acc2b",
+      "size": 8705,
+      "sha256": "23ae98258c9ec11414c4c8852ab735fc83a713aa475abfcc8b97d489b560708d",
+      "git_blob_sha": "5ff682752a66776a8e693f5df0eb953a2e7b7952",
       "storage": "file",
       "source": "site/works/fish/index.html"
     },
     {
       "path": "works/future/index.html",
-      "size": 8065,
-      "sha256": "93c056da81cb0f20e6dca13f1c6965d1353aaaf9ba3aee89e5547373c57a6e1b",
-      "git_blob_sha": "367f4264f7112fe6f7bdac0803575e72a6ad2eda",
+      "size": 8381,
+      "sha256": "4e8fcb8d4e26ace68cd21ed2833208c06702544d15d657d4782d7c506027319e",
+      "git_blob_sha": "3218bc4526c247be394288fc3bcc2a71393798f4",
       "storage": "file",
       "source": "site/works/future/index.html"
     },
     {
       "path": "works/index.html",
-      "size": 12392,
-      "sha256": "6c91be5dee712848900333e2c15cc8b0f2e055150ed4ec7b3e7a0de5210dc08b",
-      "git_blob_sha": "913a33787ffe586514c546c7b43e602f18bb91f2",
+      "size": 2921,
+      "sha256": "cb35ed77bd0fa237a3e4251bb68b715bad128139e1018226241d41179a67a9ac",
+      "git_blob_sha": "2ca264b6820ffea75945c002d3d078990c055296",
       "storage": "file",
       "source": "site/works/index.html"
     },
     {
       "path": "works/ip/index.html",
-      "size": 9173,
-      "sha256": "0deef31f05d80904cc5de56604e2b5961961bc8c231cfbdaf58cac90da41b2d5",
-      "git_blob_sha": "c6ec35c0ea9a7199777ff0f13e1a5146f04e1415",
+      "size": 9489,
+      "sha256": "2c1ee76f0ff0c39d38a70136736b37b72e5e7aecbadd57ac95f07feeeb128333",
+      "git_blob_sha": "f8fd7c5e3737bbff6e26091a63d65279d3caf162",
       "storage": "file",
       "source": "site/works/ip/index.html"
     },
     {
       "path": "works/recruit/index.html",
-      "size": 8337,
-      "sha256": "96740098fc48e861d38015b3cebc0fc24155568ce34d7587cf2568aa419f9290",
-      "git_blob_sha": "199647938704f3d5f475700f74c3e56cb94e8122",
+      "size": 8653,
+      "sha256": "00f0961e104b7446cc7246d77d9b51df160e2290bdd928777fcff01ba3f47a8b",
+      "git_blob_sha": "f35c1d65974472630fc6a24183184b0732084292",
       "storage": "file",
       "source": "site/works/recruit/index.html"
     },
     {
       "path": "works/spring/index.html",
-      "size": 8309,
-      "sha256": "668fd9cef73988da0662542c599fd2c69630ec133ee37a9cdd9655bf228bb3e0",
-      "git_blob_sha": "97506f36abca3615794c481e933140a5afd814d0",
+      "size": 8625,
+      "sha256": "915bb3a73b06682214a0b465c2c89df96c59224ed3e239d8a8abef4a31a279fc",
+      "git_blob_sha": "a665bf80759953e28078de9b164a149f9865a527",
       "storage": "file",
       "source": "site/works/spring/index.html"
     },
     {
       "path": "works/tomato/index.html",
-      "size": 8204,
-      "sha256": "6008c977fbcab4ad0eb738c14fc098aff0cb1af007705515fb3c3f5a37a94cc6",
-      "git_blob_sha": "01b3808ec15d169f0f40acefe84b1776951a97e2",
+      "size": 8520,
+      "sha256": "73732a8c4fb315b222ae349fc4c6399d7c5776ff7d89af65b6559422c29ba2f2",
+      "git_blob_sha": "66b8f3d4800f11952559c47c7e1b2aea0397403c",
       "storage": "file",
       "source": "site/works/tomato/index.html"
     },
     {
       "path": "works/ui/index.html",
-      "size": 10271,
-      "sha256": "c419a0ab0b849601c19876c50bae5b0b31b9e9a6c0470e09204484b42f1a12ad",
-      "git_blob_sha": "48186cc8afe82380a142676ae08fd058863df87b",
+      "size": 10587,
+      "sha256": "78c8a13b4b2fef806b1ecac4a3a5fc0aeaf9124c485aa0d15bc4713aff06933d",
+      "git_blob_sha": "d5d59a8e909b30fac6f8b0193ed755312db9bcd6",
       "storage": "file",
       "source": "site/works/ui/index.html"
     },
     {
       "path": "works/vi/index.html",
-      "size": 10361,
-      "sha256": "88ddd1a00b6d6da3aee5e7b65e88038434008605c300efa23875eabf2bcaf5a1",
-      "git_blob_sha": "4c205be73d00f5f77d670874344341372591a0af",
+      "size": 10677,
+      "sha256": "bd4ba7da8da5126428a62cce3a60863cc581ed95ff0173b4995033e88736f872",
+      "git_blob_sha": "a9463cbdf35b9053911b5832f2438b5ee47d29a2",
       "storage": "file",
       "source": "site/works/vi/index.html"
     },
     {
       "path": "works/vr/index.html",
-      "size": 8286,
-      "sha256": "b70d0d3236cb9c70d34b400f92397feb57817ff9807d6ca5193ecdbcc3744ba2",
-      "git_blob_sha": "7f9071e83cdd8df35409209e1d305564bebb7d93",
+      "size": 8602,
+      "sha256": "a4ebcfc0fd0a65458ed5e531d81b2014ca3818093bbbc0dd104e7555937d8f3b",
+      "git_blob_sha": "f7084a1430efbb1725c097f632804453e4a92434",
       "storage": "file",
       "source": "site/works/vr/index.html"
     }

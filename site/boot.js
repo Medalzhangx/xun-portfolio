@@ -15,12 +15,12 @@
   system.addEventListener('change',()=>{if(!preference)apply(system.matches?'dark':'light')});reduced.addEventListener('change',syncArtwork);
   addEventListener('storage',e=>{if(e.key==='xun:theme'){preference=e.newValue;apply(['light','dark'].includes(preference)?preference:system.matches?'dark':'light')}});
   addEventListener('DOMContentLoaded',()=>{syncButton();syncArtwork()},{once:true});
-  // The script's own directory is the project root, including on GitHub Pages.
   const basePath=new URL('.',document.currentScript.src).pathname;
   const route=url=>{const p=new URL(url,location.href);return p.origin===location.origin&&p.pathname.startsWith(basePath)?'/'+p.pathname.slice(basePath.length):null};
   window.XunSite={basePath,route};
   const slug=url=>route(url)?.match(/^\/works\/([^/]+)\/$/)?.[1];
-  function plan(from,to){const a=new URL(from,location.href),b=new URL(to,location.href);if(slug(b)&&route(a)==='/works/')return{kind:'project',slug:slug(b)};if(slug(a)&&route(b)==='/works/')return{kind:'back',slug:slug(a)};return{kind:'page'}}
+  const overview=url=>['/','/works/'].includes(route(url));
+  function plan(from,to){const a=new URL(from,location.href),b=new URL(to,location.href);if(slug(b)&&overview(a))return{kind:'project',slug:slug(b)};if(slug(a)&&overview(b))return{kind:'back',slug:slug(a)};return{kind:'page'}}
   let pending;try{pending=JSON.parse(sessionStorage.getItem('xun:transition'));sessionStorage.removeItem('xun:transition')}catch{}
   const incoming=pending&&Date.now()-pending.at<10000&&new URL(pending.to,location.href).pathname===location.pathname?pending:null;
   const state=window.XunBoot={incoming,viewTransition:null};if(incoming)root.dataset.arrival=incoming.kind;
