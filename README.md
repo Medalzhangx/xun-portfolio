@@ -36,3 +36,5 @@ python3 -B tools/build_site.py
 V10 refinements: vertical navigation selection, viewport-safe hero, white light theme, grid cover backgrounds, one native video player, clearer typography and updated project title.
 
 Grid background Figma screenshot: https://www.figma.com/pt-br/ai/our-approach/ (official Figma product interface). Other grid images and software icons reuse existing portfolio assets.
+
+V11: add a stronger home grid backdrop, increase collage visibility, and restore a horizontal spring navigation indicator.

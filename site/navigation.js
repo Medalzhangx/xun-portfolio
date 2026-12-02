@@ -1,12 +1,11 @@
-import {animateSpring,springScrollTo,stopScrollSpring} from './spring.js?v=10';
+import {createSpring,springScrollTo,stopScrollSpring} from './spring.js?v=10';
 function createIndicator(nav,links){
- const indicator=document.createElement('span');indicator.className='nav-indicator';indicator.setAttribute('aria-hidden','true');nav.append(indicator);let previous=-1;
+ const indicator=document.createElement('span');indicator.className='nav-indicator';indicator.setAttribute('aria-hidden','true');nav.append(indicator);let initialized=false;
+ const spring=createSpring({x:0,width:40},({x,width})=>{indicator.style.transform='translate3d('+x+'px,0,0)';indicator.style.width=width+'px';},{stiffness:230,damping:28});
  function follow(immediate=false){
-  const index=links.findIndex(link=>link.hasAttribute('aria-current'));indicator.hidden=index<0;if(index<0)return;
-  const rect=links[index].getBoundingClientRect(),parent=nav.getBoundingClientRect();
-  indicator.style.left=(rect.left-parent.left)+'px';indicator.style.width=rect.width+'px';
-  if(!immediate&&previous>=0&&previous!==index){const direction=Math.sign(index-previous);animateSpring(indicator,p=>({opacity:Math.max(0,Math.min(p,1)),transform:'translateY('+direction*6*(1-p)+'px)'}),{stiffness:170,damping:27});}
-  previous=index;
+  const link=links.find(link=>link.hasAttribute('aria-current'));indicator.hidden=!link;if(!link)return;
+  const rect=link.getBoundingClientRect(),parent=nav.getBoundingClientRect();
+  spring.to({x:rect.left-parent.left,width:rect.width},{immediate:immediate||!initialized});initialized=true;
  }
  addEventListener('resize',()=>follow(true));document.fonts?.ready.then(()=>follow(true));follow(true);return follow;
 }
