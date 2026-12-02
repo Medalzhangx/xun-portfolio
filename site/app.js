@@ -1,13 +1,13 @@
-import './cover-motion.js?v=16';
-import {animateDialog,animateImage,enterPage} from './motion.js?v=12';
-import {initializeFilters} from './filters.js?v=17';
+import './cover-motion.js?v=18';
+import {animateDialog,animateImage,enterPage} from './motion.js?v=18';
+import {initializeFilters} from './filters.js?v=18';
 import {springRailBy} from './spring.js?v=12';
-import { initializeSectionNavigation } from './navigation.js?v=12';
+import { initializeSectionNavigation } from './navigation.js?v=18';
 const $$=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
 const $=(selector,root=document)=>root.querySelector(selector);
 const siteBase=window.XunSite?.basePath||new URL('.',import.meta.url).pathname;
 
-for(const link of $$('[data-return-works]'))link.addEventListener('click',event=>{try{const s=JSON.parse(sessionStorage.getItem('xun:works'));const url=s?.url&&new URL(s.url,location.origin);if(s?.layout==='one-page-v9'&&url?.origin===location.origin&&url.pathname===siteBase){event.preventDefault();sessionStorage.setItem('xun:restore-works','1');location.href=url.href;}}catch{}});
+for(const link of $$('[data-return-works]'))link.addEventListener('click',event=>{try{const s=JSON.parse(sessionStorage.getItem('xun:works'));const url=s?.url&&new URL(s.url,location.origin);if(s?.layout==='one-page-v9'&&url?.origin===location.origin&&url.pathname===siteBase){event.preventDefault();sessionStorage.setItem('xun:restore-works','1');url.hash='';location.href=url.href;}}catch{}});
 
 let toastTimer;
 function toast(text){let el=$('[data-toast]');if(!el){el=document.createElement('div');el.className='toast';el.dataset.toast='';el.setAttribute('role','status');el.setAttribute('aria-live','polite');document.body.append(el);}el.textContent=text;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{el.hidden=true},2300);}

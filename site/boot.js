@@ -21,15 +21,28 @@
   const basePath=new URL('.',document.currentScript.src).pathname;
   const route=url=>{const p=new URL(url,location.href);return p.origin===location.origin&&p.pathname.startsWith(basePath)?'/'+p.pathname.slice(basePath.length):null};
   window.XunSite={basePath,route};
+  let savedReturn=null;
+  try{
+    const saved=JSON.parse(sessionStorage.getItem('xun:works'));
+    const returnUrl=saved?.url&&new URL(saved.url,location.origin);
+    const requested=sessionStorage.getItem('xun:restore-works')==='1';
+    const back=performance.getEntriesByType('navigation')[0]?.type==='back_forward';
+    if(route(location.href)==='/'&&(requested||back)&&saved?.layout==='one-page-v9'&&returnUrl?.pathname===location.pathname&&returnUrl.search===location.search){
+      savedReturn=saved;root.classList.add('restoring-works');history.scrollRestoration='manual';
+    }
+  }catch{}
+  window.XunReturn={saved:savedReturn,finish(){root.classList.remove('restoring-works');sessionStorage.removeItem('xun:restore-works')}};
+  if(savedReturn)setTimeout(()=>window.XunReturn.finish(),4000);
+
   const slug=url=>route(url)?.match(/^\/works\/([^/]+)\/$/)?.[1];
   const overview=url=>['/','/works/'].includes(route(url));
   function plan(from,to){const a=new URL(from,location.href),b=new URL(to,location.href);if(slug(b)&&overview(a))return{kind:'project',slug:slug(b)};if(slug(a)&&overview(b))return{kind:'back',slug:slug(a)};return{kind:'page'}}
   let pending;try{pending=JSON.parse(sessionStorage.getItem('xun:transition'));sessionStorage.removeItem('xun:transition')}catch{}
   const incoming=pending&&Date.now()-pending.at<10000&&new URL(pending.to,location.href).pathname===location.pathname?pending:null;
-  const state=window.XunBoot={incoming,viewTransition:null};if(incoming)root.dataset.arrival=incoming.kind;
+  const state=window.XunBoot={incoming,viewTransition:null,restoring:!!savedReturn};if(incoming)root.dataset.arrival=incoming.kind;
   function clear(){document.querySelectorAll('[data-transition-active]').forEach(el=>{el.style.viewTransitionName='';el.removeAttribute('data-transition-active')})}
   function nameMedia(p,outgoing){clear();if(!p.slug)return;const list=(p.kind==='project')===outgoing;const el=document.querySelector(list?`[data-card-media="${p.slug}"]`:`[data-hero-media="${p.slug}"]`);if(el&&el.getBoundingClientRect().width){el.style.viewTransitionName='project-media';el.dataset.transitionActive=''}}
   document.addEventListener('click',e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest('a[href]');if(!a||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return;const to=new URL(a.href,location.href);if(to.origin!==location.origin||to.pathname===location.pathname||!to.pathname.endsWith('/'))return;const p=plan(location.href,to.href);root.dataset.transition=p.kind;nameMedia(p,true);try{sessionStorage.setItem('xun:transition',JSON.stringify({...p,from:location.href,to:to.href,at:Date.now()}))}catch{}},{capture:true});
   addEventListener('pageswap',e=>{if(!e.viewTransition||reduced.matches)return;root.removeAttribute('data-vt-mode');if(!e.activation?.entry?.url)return;const p=plan(location.href,e.activation.entry.url);root.dataset.transition=p.kind;nameMedia(p,true)});
-  addEventListener('pagereveal',e=>{state.viewTransition=e.viewTransition;if(!e.viewTransition||reduced.matches){root.removeAttribute('data-arrival');return}const from=window.navigation?.activation?.from?.url||incoming?.from;const p=from?plan(from,location.href):incoming||{kind:'page'};root.dataset.arrival=p.kind;root.dataset.transition=p.kind;nameMedia(p,false);e.viewTransition.ready.then(clear).catch(()=>{});e.viewTransition.finished.finally(()=>root.removeAttribute('data-arrival'))});
+  addEventListener('pagereveal',e=>{state.viewTransition=e.viewTransition;if(savedReturn){e.viewTransition?.skipTransition();root.removeAttribute('data-arrival');return;}if(!e.viewTransition||reduced.matches){root.removeAttribute('data-arrival');return}const from=window.navigation?.activation?.from?.url||incoming?.from;const p=from?plan(from,location.href):incoming||{kind:'page'};root.dataset.arrival=p.kind;root.dataset.transition=p.kind;nameMedia(p,false);e.viewTransition.ready.then(clear).catch(()=>{});e.viewTransition.finished.finally(()=>root.removeAttribute('data-arrival'))});
 })();

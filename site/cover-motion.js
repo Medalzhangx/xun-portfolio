@@ -7,3 +7,9 @@ if(home&&art){
  new ResizeObserver(schedule).observe(art);new ResizeObserver(schedule).observe(home);
  addEventListener('resize',schedule,{passive:true});addEventListener('pageshow',schedule);addEventListener('load',schedule,{once:true});document.fonts?.ready.then(schedule);schedule();setTimeout(schedule,1100);
 }
+
+const works=document.querySelector('.module-works'),cover=works?.querySelector('.page-title'),filters=works?.querySelector('.filters'),results=works?.querySelector('[data-project-results]');
+if(cover&&filters&&results){
+ const fit=()=>{const header=document.querySelector('.site-header'),gap=results.getBoundingClientRect().top-cover.getBoundingClientRect().bottom,top=header.offsetHeight+20+parseFloat(getComputedStyle(works).paddingTop);cover.style.minHeight=Math.max(240,innerHeight-top-gap+10)+'px';};
+ new ResizeObserver(fit).observe(filters);addEventListener('resize',fit,{passive:true});addEventListener('load',fit,{once:true});document.fonts?.ready.then(fit);fit();
+}

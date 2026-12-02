@@ -1,18 +1,18 @@
 {
   "project": "XUN Portfolio",
   "source_commit": null,
-  "exported_at_utc": "2026-12-02T03:07:27.197091+00:00",
+  "exported_at_utc": "2026-12-02T05:12:05.192037+00:00",
   "origin": "https://zyx20050706-commits.github.io",
   "base_path": "/xun-portfolio/",
   "site_url": "https://zyx20050706-commits.github.io/xun-portfolio/",
-  "frontend_files": 148,
+  "frontend_files": 151,
   "html_files": 16,
   "work_videos": 8,
   "all_mp4_files": 10,
   "excluded_files": [
     "_headers"
   ],
-  "source_base_commit": "c91bb9a2c7d140256bb206a2f65ba2f05ccdbe8d",
-  "release_version": "V17",
-  "frontend_bytes": 182827170
+  "source_base_commit": "e0b6a0ff4134b80445c5c9c540ba8494dd10249f",
+  "release_version": "V18",
+  "frontend_bytes": 182825660
 }
