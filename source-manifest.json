@@ -1,24 +1,24 @@
 {
   "format": 1,
   "chunk_size": 2097152,
-  "prepared_at_utc": "2026-12-02T07:47:37+00:00",
+  "prepared_at_utc": "2026-12-02T12:24:52+00:00",
   "source_metadata": {
-    "project": "XUN'SPORTFOLIO",
+    "project": "XUN Portfolio",
     "source_commit": null,
-    "exported_at_utc": "2026-12-02T07:45:35.883558+00:00",
+    "exported_at_utc": "2026-12-02T12:23:22.381926+00:00",
     "origin": "https://zyx20050706-commits.github.io",
     "base_path": "/xun-portfolio/",
     "site_url": "https://zyx20050706-commits.github.io/xun-portfolio/",
-    "frontend_files": 154,
+    "frontend_files": 159,
     "html_files": 16,
     "work_videos": 8,
     "all_mp4_files": 10,
     "excluded_files": [
       "_headers"
     ],
-    "source_base_commit": "efa3860bbf88de9c9eb1f6be64aa299b21a42ab5",
-    "release_version": "V29",
-    "frontend_bytes": 182883028
+    "source_base_commit": "6f05cc4818f9e12693860daf5dd246ca152ce5b7",
+    "release_version": "V30",
+    "frontend_bytes": 189258201
   },
   "files": [
     {
@@ -31,17 +31,17 @@
     },
     {
       "path": "404.html",
-      "size": 3020,
-      "sha256": "169d75af12f97db61f6d4845d661527da969f0481b8eff9d4751123d0485fe7a",
-      "git_blob_sha": "ecb8927f3f3fdf26fb1a6a0f349c5d6833eefb40",
+      "size": 3192,
+      "sha256": "f65ce433ad2b6fa98a05f2250d8889aabcdbcc3501346d735b31cff7d2eccf5e",
+      "git_blob_sha": "f69a242f79c05b842f3294a139b17aad0eff4d20",
       "storage": "file",
       "source": "site/404.html"
     },
     {
       "path": "SHA256SUMS",
-      "size": 14591,
-      "sha256": "8a35fac7223c15e7a8c060b497d9e3fe99e9997592ca5f79198b696a20b796d1",
-      "git_blob_sha": "6427c56edc132a1343f3dcb3323b674fee52e110",
+      "size": 14837,
+      "sha256": "88fceb1126c6ff55bc223ef477d2749a10deb94602396e6c60a96b37e9b571e8",
+      "git_blob_sha": "e6a09fccc20da05213030ce141b7c6109129a2b4",
       "storage": "file",
       "source": "site/SHA256SUMS"
     },
@@ -52,6 +52,14 @@
       "git_blob_sha": "4f65a346b163e4b6c64479a7d5a1667cdcba39a9",
       "storage": "file",
       "source": "site/app.js"
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "size": 7130,
+      "sha256": "fd32f68b25fed06bfea0ec88514b850cac20903a5c22b14f7eab0e9cafa1df97",
+      "git_blob_sha": "c2bd76aac7c6c87884f2abc5b055fc2446b3bb94",
+      "storage": "file",
+      "source": "site/apple-touch-icon.png"
     },
     {
       "path": "assets/backgrounds/comfy-workflow.webp",
@@ -214,6 +222,27 @@
       "source": "site/assets/home/red-crayon.webp"
     },
     {
+      "path": "assets/home/studio-day-alpha-m.webp",
+      "size": 2493104,
+      "sha256": "5cd212ef008595755d609364536361122c9a7ff90e2fc680f6730a84f830afc1",
+      "git_blob_sha": "1b591638c40c8f163edc36d7f268b92dc5fff27c",
+      "storage": "chunks",
+      "chunks": [
+        {
+          "path": "source-chunks/1b591638c40c8f163edc36d7f268b92dc5fff27c/0000.part",
+          "size": 2097152,
+          "sha256": "23dec6edbffc3cb30cd4a88e14f38c441fd706f35cced864a61ea33b087cf225",
+          "git_blob_sha": "317a8ac16d3baada6099211d5063eb94094341a6"
+        },
+        {
+          "path": "source-chunks/1b591638c40c8f163edc36d7f268b92dc5fff27c/0001.part",
+          "size": 395952,
+          "sha256": "98e99d10ce5df118546546c2949ed8e15c39faa23a3ae62e5dc081cef10290c6",
+          "git_blob_sha": "9ac53b83531c601f17d3a8f5ee685d684af3ae4f"
+        }
+      ]
+    },
+    {
       "path": "assets/home/studio-day-alpha.webp",
       "size": 3776102,
       "sha256": "5142ef322d79fd683e665a128439cc4b4b37dc240a8d1f8e23a8b2b4aee29d48",
@@ -249,6 +278,27 @@
       "git_blob_sha": "1a0ada886c698e1c9d68f2f22bfb3b78f302718d",
       "storage": "file",
       "source": "site/assets/home/studio-day.webp"
+    },
+    {
+      "path": "assets/home/studio-night-alpha-m.webp",
+      "size": 3857032,
+      "sha256": "0c8cc2b8224ae64f879a15550c561b45de4469d2e760c36fcfe44132fe40277d",
+      "git_blob_sha": "5327c1df0ae7d2a218a72536c7cea96db335ab76",
+      "storage": "chunks",
+      "chunks": [
+        {
+          "path": "source-chunks/5327c1df0ae7d2a218a72536c7cea96db335ab76/0000.part",
+          "size": 2097152,
+          "sha256": "04c09d411ac91cdddf7d0a0f4a1e086628b392e6adde17afade17d4181b0e9ff",
+          "git_blob_sha": "b9a252f3f4add99a324ddffb0162d7ed47dcdec3"
+        },
+        {
+          "path": "source-chunks/5327c1df0ae7d2a218a72536c7cea96db335ab76/0001.part",
+          "size": 1759880,
+          "sha256": "ec6b98d22d93d9a593e81710d3cbe26306724e89f735b5141797c1e370b4b34d",
+          "git_blob_sha": "be070ac98d0b823946bf46b99433d3428eab30ff"
+        }
+      ]
     },
     {
       "path": "assets/home/studio-night-alpha.webp",
@@ -1533,9 +1583,9 @@
     },
     {
       "path": "contact/index.html",
-      "size": 3114,
-      "sha256": "b2a2eb67b57c128bf45c9cacb30f38dffe7e5ee8e825c352fac969de851a71e4",
-      "git_blob_sha": "09889c6d7cacf1fd8c511c424b420e5303290d7c",
+      "size": 3286,
+      "sha256": "a8924fd9ac55bef57112a4b358a76b6f607e3c4e13338a32aaddf5f0ab26db8e",
+      "git_blob_sha": "78f9b33c5a0b8bf51e38c0173ff297954da4cb2c",
       "storage": "file",
       "source": "site/contact/index.html"
     },
@@ -1550,16 +1600,32 @@
     {
       "path": "deployment-meta.json",
       "size": 529,
-      "sha256": "8dbcc5a2724ad0f882b61d91b35ee016259bd2b45bb02ef3c39a068eebb9aa2a",
-      "git_blob_sha": "70006a7d3a5d55c1a2feb9fc25efd6bb7885e56d",
+      "sha256": "c6581b047ef72062c117df8999e58838c071fdd3a1f8694be22674b883a26751",
+      "git_blob_sha": "6f9d103b32184d3b965df47cc3638f361438fd0f",
       "storage": "file",
       "source": "site/deployment-meta.json"
     },
     {
+      "path": "favicon-32.png",
+      "size": 1060,
+      "sha256": "f508e0a93089e9173da73c00953242d9caf01488fe018591ca5ca07020ace6d8",
+      "git_blob_sha": "a9a7576d7a31a3f8dbe2751c9fcc3e20175eb4d5",
+      "storage": "file",
+      "source": "site/favicon-32.png"
+    },
+    {
+      "path": "favicon.ico",
+      "size": 5604,
+      "sha256": "390a9b2b0573e9410eff0a1cf42bb1ed09ee5d42a0eaba9be9fd07c86b3feec3",
+      "git_blob_sha": "31f378830eb3c008edcc3544c9fbe7835eb34800",
+      "storage": "file",
+      "source": "site/favicon.ico"
+    },
+    {
       "path": "favicon.svg",
-      "size": 232,
-      "sha256": "d16e8254f92b982561e6f9819bf2640dc37df51cdc5adce21f2e5e9329dc5c28",
-      "git_blob_sha": "1ecc3a4abba2829a9826ffe30d34e6e15b838cce",
+      "size": 3925,
+      "sha256": "b37b1aa08557aedbb961191c3fcc6793b8820e71d656b126523a48f0e0eb0278",
+      "git_blob_sha": "ae610b31878f1e0e8d16ce4e0e797b75c07274cd",
       "storage": "file",
       "source": "site/favicon.svg"
     },
@@ -1581,9 +1647,9 @@
     },
     {
       "path": "index.html",
-      "size": 50979,
-      "sha256": "5b046b322609957164cc581dea8a8d05f6db592d958f824caf85e422642914a3",
-      "git_blob_sha": "7d51bb1591eb766d5cd55fb18896dda410f0c743",
+      "size": 51126,
+      "sha256": "d9905e6778e45ae53a74cd5a983b307a30025bb817e107bc78e416e050482af1",
+      "git_blob_sha": "99f54047dd5ef2c168fedff2ccbdb614634a2206",
       "storage": "file",
       "source": "site/index.html"
     },
@@ -1637,9 +1703,9 @@
     },
     {
       "path": "resume/index.html",
-      "size": 3119,
-      "sha256": "36b172158c00ae70673ced36026890f69c2ab2ecd5abb9d22b797692fffe7e1a",
-      "git_blob_sha": "01a149a96e3a13064d63a2517b45fd3543f24b25",
+      "size": 3291,
+      "sha256": "f33d902a8f23397146b96ac59d7c720b0b8348446cbd7ff0b45236752a2694ce",
+      "git_blob_sha": "6fcb10e6c8047e3c4a48732174d68d72c724e803",
       "storage": "file",
       "source": "site/resume/index.html"
     },
@@ -1701,141 +1767,99 @@
     },
     {
       "path": "works/aesthetic/index.html",
-      "size": 9412,
-      "sha256": "0187a36714dc298c31e3fbbcddc037ced86cccd3701646698dd25a7cb18f4216",
-      "git_blob_sha": "bf4d4dcdc53142de4628dd2b5e1b5957df8b9dab",
+      "size": 9584,
+      "sha256": "3cc9b13c63f55304feb8617c0535e56c5948d2fd5d147bddf8900f4b879adf81",
+      "git_blob_sha": "b182abd62103e85d22fda28ff4b106519f0dea08",
       "storage": "file",
       "source": "site/works/aesthetic/index.html"
     },
     {
       "path": "works/farm/index.html",
-      "size": 9014,
-      "sha256": "2b0864b10a712c545029991b9d15cdddd13b2e7715ab9c46bedfa6e56a443be4",
-      "git_blob_sha": "48d04ac84842755fe4c80ee03637bfb024991584",
+      "size": 9186,
+      "sha256": "e15d49ed19bb97ddca17fdd7d13324f1abac935f30246f84f24efbc9a8982d1d",
+      "git_blob_sha": "e78e03b4fec8f52ac7d5da129ba3a553833a4cda",
       "storage": "file",
       "source": "site/works/farm/index.html"
     },
     {
       "path": "works/fish/index.html",
-      "size": 9029,
-      "sha256": "0cf765f1bcb77ef2598aa0663de892bd6b37712912b1d78dc585c5db02cbde11",
-      "git_blob_sha": "58dda3d85306361a96a43a200cd440e005d97c8d",
+      "size": 9201,
+      "sha256": "890490290b37285996e7a70fc6e848b7367386a3e2392e82731fd1850093adf2",
+      "git_blob_sha": "dd60890f9b9fbaed254c14027a111f31cd6436a1",
       "storage": "file",
       "source": "site/works/fish/index.html"
     },
     {
       "path": "works/future/index.html",
-      "size": 9019,
-      "sha256": "674cd624ea80ce4572627cffedd781aaa47b091105df92569e485fb233e46f57",
-      "git_blob_sha": "ce709f143469b56f2066b6fe525fbbe8a71dcb60",
+      "size": 9191,
+      "sha256": "52a4a0a9281ea7b4ff0c43dee822dd210ba832de33baee052ae87f7fc3092c0c",
+      "git_blob_sha": "3955873dd43625b4a44f6e4fffed31e5bf405c4f",
       "storage": "file",
       "source": "site/works/future/index.html"
     },
     {
       "path": "works/index.html",
-      "size": 3070,
-      "sha256": "7c36932d43c141237f0bf4a8e7e97fb1002b7feb3901fad76b7e97da053dd896",
-      "git_blob_sha": "84474abc37021039a6c72f8783b4e89a91c4a873",
+      "size": 3242,
+      "sha256": "9b8d5184b47e9ac17765da2aeb99e5deebff27cad678f4135413fb841a97405f",
+      "git_blob_sha": "8ccdea6783e4f3534fd17936ac9ef0a6e1d8a078",
       "storage": "file",
       "source": "site/works/index.html"
     },
     {
       "path": "works/ip/index.html",
-      "size": 8608,
-      "sha256": "839c9f13a52db9b4fd96a5d539e766fe8082c6bc808f2ab68bfe759dbf1fcf06",
-      "git_blob_sha": "8f1d74201f3d93f5fcd873c0cceb3d655676fdba",
+      "size": 8780,
+      "sha256": "b489fd2cddd475718c0fdb092040fed49c6f151abcfd9547bc9463a3d2666f62",
+      "git_blob_sha": "60ff88b4141f56f678805b77b587ae449ff0bfec",
       "storage": "file",
       "source": "site/works/ip/index.html"
     },
     {
       "path": "works/recruit/index.html",
-      "size": 8884,
-      "sha256": "bb0641ed59a18d3ed28141d59d9ed7cf294061e2d1b8db0331b3f441a7c29887",
-      "git_blob_sha": "c7b313e81069ac4bbf3d16fc242d9cac6b391198",
+      "size": 9056,
+      "sha256": "3c0843c0ea1704a1e2fbdb7d70743ebce4b475a925f0dbf58bdf7953929c6d17",
+      "git_blob_sha": "6a4db431f01f9766e4f0f7177ce02347881569f0",
       "storage": "file",
       "source": "site/works/recruit/index.html"
     },
     {
       "path": "works/spring/index.html",
-      "size": 9319,
-      "sha256": "04e09baf27bb0a85987b6969d24d945c5a3c9f8dbda676055786f8466a792168",
-      "git_blob_sha": "68fc4359389db2e4916e772a0ae955e770bb3dc8",
+      "size": 9491,
+      "sha256": "d6902c913aa8d74cc6631e8cb66128038fcf614d85da23ea9fcae81fb8709f78",
+      "git_blob_sha": "5c8ac06ebdeaa997829908f59a04944ac191cffb",
       "storage": "file",
       "source": "site/works/spring/index.html"
     },
     {
       "path": "works/tomato/index.html",
-      "size": 8650,
-      "sha256": "86d360252d12b6882bc7cbceaa0145b2b30e4dd250acc9a0621365f030664cbc",
-      "git_blob_sha": "c74a56379241afff23895f14f684eda648e70f6a",
+      "size": 8822,
+      "sha256": "97579794a18b03fdf5060878ec10a5c4df0fe47dd9a7102e73e3b4c540ad5248",
+      "git_blob_sha": "8d9a59f40f49734978321cbf5bdef26bd275f96c",
       "storage": "file",
       "source": "site/works/tomato/index.html"
     },
     {
       "path": "works/ui/index.html",
-      "size": 9381,
-      "sha256": "99cb6b937698d20c090577ba5a3cf08119f5c9eea7093f3822c843b61946ae47",
-      "git_blob_sha": "40274b4a4744f23899c998de50dcc0ca88a5d325",
+      "size": 9553,
+      "sha256": "4c39580f56fcc126b7cd17f7a609ca6139aeeb4f03b16e6389ace89758dc3bc7",
+      "git_blob_sha": "968fdcc615168e88b86661161a98cffd945fc9fb",
       "storage": "file",
       "source": "site/works/ui/index.html"
     },
     {
       "path": "works/vi/index.html",
-      "size": 9796,
-      "sha256": "29d564fe918e01560890242edb6b278ec7ecd8d275d04fd0dbbfb508fedfde63",
-      "git_blob_sha": "e5f8dd831f732d87d815af5042f24cb444460451",
+      "size": 9968,
+      "sha256": "32e6b96642e8996c9adcecf8e83c5c266bd88ab8d169466a2de084d5e4226074",
+      "git_blob_sha": "12963cb42aaafde9885d30ebfc83f3ec7b90d638",
       "storage": "file",
       "source": "site/works/vi/index.html"
     },
     {
       "path": "works/vr/index.html",
-      "size": 9252,
-      "sha256": "01f18424a751a22c3f8e39c8ff512b962ac96ba8ff7eee7f74606d3b1523cdef",
-      "git_blob_sha": "3c8fef5b583f47e65044482cdf9c70393f65d961",
+      "size": 9424,
+      "sha256": "ae29ff03de1378855b13f18390b0dbaf93ee17bec3cc09211b803bf41771047d",
+      "git_blob_sha": "8d5d8017161649f35a0c78d39b932aa7c5edc9d9",
       "storage": "file",
       "source": "site/works/vr/index.html"
-    },
-    {
-      "path": "assets/home/studio-night-alpha-m.webp",
-      "size": 3857032,
-      "sha256": "0c8cc2b8224ae64f879a15550c561b45de4469d2e760c36fcfe44132fe40277d",
-      "git_blob_sha": "5327c1df0ae7d2a218a72536c7cea96db335ab76",
-      "storage": "chunks",
-      "chunks": [
-        {
-          "path": "source-chunks/5327c1df0ae7d2a218a72536c7cea96db335ab76/0000.part",
-          "size": 2097152,
-          "sha256": "04c09d411ac91cdddf7d0a0f4a1e086628b392e6adde17afade17d4181b0e9ff",
-          "git_blob_sha": "b9a252f3f4add99a324ddffb0162d7ed47dcdec3"
-        },
-        {
-          "path": "source-chunks/5327c1df0ae7d2a218a72536c7cea96db335ab76/0001.part",
-          "size": 1759880,
-          "sha256": "ec6b98d22d93d9a593e81710d3cbe26306724e89f735b5141797c1e370b4b34d",
-          "git_blob_sha": "be070ac98d0b823946bf46b99433d3428eab30ff"
-        }
-      ]
-    },
-    {
-      "path": "assets/home/studio-day-alpha-m.webp",
-      "size": 2493104,
-      "sha256": "5cd212ef008595755d609364536361122c9a7ff90e2fc680f6730a84f830afc1",
-      "git_blob_sha": "1b591638c40c8f163edc36d7f268b92dc5fff27c",
-      "storage": "chunks",
-      "chunks": [
-        {
-          "path": "source-chunks/1b591638c40c8f163edc36d7f268b92dc5fff27c/0000.part",
-          "size": 2097152,
-          "sha256": "23dec6edbffc3cb30cd4a88e14f38c441fd706f35cced864a61ea33b087cf225",
-          "git_blob_sha": "317a8ac16d3baada6099211d5063eb94094341a6"
-        },
-        {
-          "path": "source-chunks/1b591638c40c8f163edc36d7f268b92dc5fff27c/0001.part",
-          "size": 395952,
-          "sha256": "98e99d10ce5df118546546c2949ed8e15c39faa23a3ae62e5dc081cef10290c6",
-          "git_blob_sha": "9ac53b83531c601f17d3a8f5ee685d684af3ae4f"
-        }
-      ]
     }
   ]
 }
