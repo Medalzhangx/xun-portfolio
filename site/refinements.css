@@ -87,21 +87,19 @@ body:not(.one-page)>.site-header{position:fixed;inset:0 0 auto;z-index:100;width
 
 body:not(.one-page) :is(a,button,input,select,textarea,[tabindex]){scroll-margin-block:calc(var(--header-height) + 20px) 30px}
 /* V13: muted staggered diagonal motion, with an icon-only resume cover. */
-.module-home>.home-design-grid{display:block;inset:0 -28px auto;overflow:hidden;opacity:.3;filter:grayscale(.2);mask-image:linear-gradient(to bottom,transparent 0%,#000a 23%,#000 48%,#0005 78%,transparent 100%)}
-.home-grid-plane{position:absolute;width:calc(100% + 600px);left:-300px;top:50%;display:grid;gap:16px;transform:translateY(-50%) rotate(-12deg);transform-origin:center center;pointer-events:none}
-.home-grid-plane .marquee-row{height:150px;overflow:hidden}
+.module-home>.home-design-grid{display:block;inset:0 -28px auto;overflow:hidden;opacity:.3;filter:grayscale(.2);mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 66%,transparent 100%)}
+.home-grid-plane{position:absolute;width:calc(100% + 480px);left:-240px;top:50%;display:grid;gap:18px;transform:translateY(-50%) rotate(-8deg);transform-origin:center center;pointer-events:none}
+.home-grid-plane .marquee-row{height:170px;overflow:hidden}
 .home-grid-plane .marquee-group{gap:16px;padding-right:16px}
-.home-grid-plane .collage-tile{width:244px;height:150px;border-radius:14px}
+.home-grid-plane .collage-tile{width:272px;height:170px;border-radius:14px}
 .home-grid-plane .marquee-track{animation:collage-loop 70s linear infinite}
 .home-diagonal-row:nth-child(2){translate:-130px 0}
-.home-diagonal-row:nth-child(2) .marquee-track{animation-duration:82s}
-.home-diagonal-row:nth-child(3){translate:30px 0}
-.home-diagonal-row:nth-child(3) .marquee-track{animation-duration:94s}
+.home-diagonal-row:nth-child(2) .marquee-track{animation-duration:82s;animation-direction:reverse}
 .module-resume .resume-hero.grid-cover>.resume-icons-backdrop{inset:-20px -30px;height:auto;align-content:center;opacity:.3;mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000c 65%,transparent 100%)}
 .module-resume .resume-hero.grid-cover:after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,var(--paper) 8%,transparent 72%);opacity:.65;pointer-events:none}
 [data-theme="dark"] .module-home>.home-design-grid{opacity:.24}
 @media(max-width:800px){.home-grid-plane{width:calc(100% + 400px);left:-200px;gap:12px}.home-grid-plane .marquee-row{height:125px}.home-grid-plane .collage-tile{width:202px;height:125px}.home-diagonal-row:nth-child(2){translate:-108px 0}}
-@media(max-width:520px){.module-home>.home-design-grid{inset-inline:-14px;opacity:.27}.home-grid-plane{transform:translateY(-50%) rotate(-14deg)}.module-resume .resume-hero.grid-cover>.resume-icons-backdrop{inset:-12px -16px;opacity:.27}}
+@media(max-width:520px){.module-home>.home-design-grid{inset-inline:-14px;opacity:.27}.home-grid-plane{transform:translateY(-50%) rotate(-10deg)}.module-resume .resume-hero.grid-cover>.resume-icons-backdrop{inset:-12px -16px;opacity:.27}}
 @media(prefers-reduced-motion:reduce){.home-grid-plane .marquee-track{animation:none!important}}
 
 /* V14: full-viewport cover backdrops and a clean animated-image compositor. */
@@ -117,3 +115,6 @@ body:not(.one-page) :is(a,button,input,select,textarea,[tabindex]){scroll-margin
 .university-mark{display:block;flex:none;width:56px;height:56px;overflow:hidden;border-radius:50%;background:#fff}
 .university-mark img{display:block;height:100%;width:auto;max-width:none}
 @media(max-width:520px){.education-school{gap:12px}.university-mark{width:46px;height:46px}}
+
+/* Keep full screenshot proportions above the foreground, then fade softly behind it. */
+@media(min-width:801px){.module-home>.home-design-grid{mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 38%,#0003 70%,transparent 100%)}}
