@@ -47,3 +47,5 @@ Additional screenshot sources:
 - Adobe Firefly: https://helpx.adobe.com/firefly/web/unified-generation-and-editing-experience/generate-and-edit-content.html
 - ComfyDeploy / ComfyUI: https://docs.comfydeploy.com/docs/introduction
 Existing portfolio images remain the user's work; software screenshots are background product references.
+
+V13: staggered screenshot rows move continuously along a rotated plane on the home cover, with reduced opacity and top/bottom fades. Software icon loops have moved from the skills content into the resume cover, replacing its screenshot backdrop.
