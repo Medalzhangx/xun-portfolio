@@ -10,7 +10,7 @@
     img.src=img.dataset[mode+'Poster'];if(reduced.matches)return;
     const loop=new Image();loop.onload=()=>{if(img.isConnected&&theme===mode&&!reduced.matches)img.src=loop.src};loop.src=img.dataset[mode+'Animation'];
   })}
-  function apply(next,persist=false){theme=next;root.dataset.theme=theme;root.style.colorScheme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#000000':'#fbf7f3');if(persist){preference=theme;try{localStorage.setItem('xun:theme',theme)}catch{}}syncButton();syncArtwork()}
+  function apply(next,persist=false){theme=next;root.dataset.theme=theme;root.style.colorScheme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#000000':'#ffffff');if(persist){preference=theme;try{localStorage.setItem('xun:theme',theme)}catch{}}syncButton();syncArtwork()}
   window.XunTheme={apply,syncButton,syncArtwork,current:()=>theme};apply(theme);
   system.addEventListener('change',()=>{if(!preference)apply(system.matches?'dark':'light')});reduced.addEventListener('change',syncArtwork);
   addEventListener('storage',e=>{if(e.key==='xun:theme'){preference=e.newValue;apply(['light','dark'].includes(preference)?preference:system.matches?'dark':'light')}});

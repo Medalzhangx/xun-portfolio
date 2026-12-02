@@ -31,3 +31,8 @@ python3 -B tools/build_site.py
 在 GitHub 仓库 Settings → Pages 中选择 **GitHub Actions**。推送 `main`，或在 Actions 页面手动运行部署工作流。工作流使用官方 `actions/checkout@v4`、`configure-pages@v5`、`upload-pages-artifact@v3` 和 `deploy-pages@v5`。只发布本仓库作品集，不修改现有的个人根站点。
 
 网页的 canonical、Open Graph、站点地图及所有资源已适配项目路径。发布后需在正式地址核对手机布局、手绘动画、视频播放与拖动、作品筛选和详情返回。源提交与原始导出信息可见 `source-manifest.json` 的 `source_metadata`。
+
+
+V10 refinements: vertical navigation selection, viewport-safe hero, white light theme, grid cover backgrounds, one native video player, clearer typography and updated project title.
+
+Grid background Figma screenshot: https://www.figma.com/pt-br/ai/our-approach/ (official Figma product interface). Other grid images and software icons reuse existing portfolio assets.
