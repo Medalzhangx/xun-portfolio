@@ -125,3 +125,11 @@ body:not(.one-page) :is(a,button,input,select,textarea,[tabindex]){scroll-margin
  .home-grid-plane .home-desktop-row{display:block;translate:40px 0}
  .home-desktop-row .marquee-track{animation-duration:94s;animation-direction:normal}
 }
+
+.one-page .site-footer{display:none}
+.one-page .module-contact{min-height:calc(100svh - var(--header-height));display:flex;align-items:center}
+.one-page .module-contact .contact-main{width:100%;min-height:0;padding-block:clamp(55px,8vh,100px)}
+.film-info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(25px,4vw,60px)}
+.film-info-grid h3{font-size:21px;margin:0 0 16px}.film-info-grid p,.film-info-grid li{font-size:16px;line-height:1.9;color:var(--text-secondary)}
+.film-info-grid ul{margin:0;padding-left:1.2em}.film-info-grid p{margin:0}
+@media(max-width:800px){.film-info-grid{grid-template-columns:1fr;gap:28px}.module-home>.home-design-grid{--home-grid-height:240px}}

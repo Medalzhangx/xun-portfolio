@@ -1,6 +1,6 @@
 import './cover-motion.js?v=16';
 import {animateDialog,animateImage,enterPage} from './motion.js?v=12';
-import {initializeFilters} from './filters.js?v=12';
+import {initializeFilters} from './filters.js?v=17';
 import {springRailBy} from './spring.js?v=12';
 import { initializeSectionNavigation } from './navigation.js?v=12';
 const $$=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
