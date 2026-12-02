@@ -181,9 +181,9 @@ body:has(.project-toolbar) :is(a,button,input,select,textarea,[tabindex]){scroll
 
 /* V23: quiet fading navigation, an inline resume download, and a cleaner farm crop. */
 .site-header,body:not(.one-page)>.site-header{background:transparent;isolation:isolate}
-.site-header::before{content:"";position:absolute;inset:0 0 -28px;z-index:-1;pointer-events:none;background:var(--paper);mask-image:linear-gradient(to bottom,#000 0%,#000 38%,#000e 64%,#0006 84%,transparent 100%)}
-.project-toolbar{background:transparent;isolation:isolate}
-.project-toolbar::before{content:"";position:absolute;inset:0 0 -24px;z-index:-1;pointer-events:none;background:var(--paper);mask-image:linear-gradient(to bottom,#000 0%,#000 54%,#000a 76%,transparent 100%)}
+.site-header::before{content:"";position:absolute;inset:0 0 -160px;z-index:-1;pointer-events:none;background:var(--paper);mask-image:linear-gradient(to bottom,#000 0%,#000f 14%,#000e 28%,#000b 42%,#0007 58%,#0003 74%,#0001 88%,transparent 100%)}
+.project-toolbar{background:transparent;isolation:isolate;z-index:110}
+.project-toolbar::before{content:none}
 .resume-advantages-heading{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .resume-advantages-heading h3{margin:0;font-size:var(--type-section);font-weight:850;line-height:1.3;letter-spacing:-.035em}
 .resume-advantages-heading .pill{flex:none;min-height:50px;padding:12px 24px;font-size:16px;white-space:nowrap}
@@ -192,3 +192,6 @@ body:has(.project-toolbar) :is(a,button,input,select,textarea,[tabindex]){scroll
 @media(max-width:800px){.resume-advantages .advantage-copy{grid-column:1}.resume-advantages-heading{gap:14px}.resume-advantages-heading .pill{min-height:46px;padding:11px 20px}}
 @media(max-width:520px){.resume-advantages-heading h3{font-size:28px}.resume-advantages-heading .pill{min-height:44px;padding:11px 17px;font-size:15px}}
 @media print{.resume-advantages-heading .pill{display:none}}
+
+/* V24: a longer continuous fade, with floating detail controls above it. */
+@media(max-width:520px){.site-header::before{bottom:-132px}}
