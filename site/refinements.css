@@ -149,3 +149,18 @@ html.restoring-works *{animation:none!important;transition:none!important}
 @media(max-width:800px){.film-project-info{padding-block:36px}.film-info-grid{gap:32px}.film-info-grid ul{grid-template-columns:1fr}.film-info-grid p{font-size:17px}.film-info-grid h3{font-size:21px}.film-info-grid li{padding:15px}}
 
 .lightbox-stage>.icon-button{width:auto;min-width:72px;padding-inline:12px;font-size:14px}
+
+/* V20: both original animation layers are already mounted before theme changes. */
+.home-art>.studio-theme-layer{transition:none!important;animation:none;opacity:1}
+.home-art>.studio-dark{position:absolute;inset:0;opacity:0;background:url('/xun-portfolio/assets/home/studio-night.webp') center/contain no-repeat}
+[data-theme="dark"] .home-art>.studio-light{opacity:0}
+[data-theme="dark"] .home-art>.studio-dark{opacity:1}
+.tool-icon-frame{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;overflow:hidden;background:#fff}
+.film-info-grid li .tool-icon-frame img{display:block;width:34px;height:34px;object-fit:contain;border-radius:0}
+.film-info-grid .film-tool-symbol{width:44px;height:44px;border-radius:12px}
+
+/* While the original night file warms, recolor the running transparent line art instantly. */
+[data-theme="dark"] .home-art>.studio-light{opacity:1;filter:invert(1)}
+[data-theme="dark"] .home-art>.studio-dark{opacity:0}
+[data-theme="dark"] .home-art:has(>.studio-dark[data-ready])>.studio-light{opacity:0}
+[data-theme="dark"] .home-art:has(>.studio-dark[data-ready])>.studio-dark{opacity:1}

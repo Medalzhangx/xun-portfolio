@@ -4,14 +4,10 @@
   let preference;try{preference=localStorage.getItem('xun:theme')}catch{}
   let theme=['light','dark'].includes(preference)?preference:system.matches?'dark':'light';
   function syncButton(){document.querySelectorAll('[data-theme-toggle]').forEach(b=>{const label=theme==='dark'?'切换为浅色模式':'切换为深色模式';b.setAttribute('aria-label',label);b.title=label;b.setAttribute('aria-pressed',String(theme==='dark'))})}
-  function syncArtwork(){document.querySelectorAll('[data-theme-art]').forEach(img=>{
-    const mode=theme,poster=img.dataset[mode+'Poster'],animation=img.dataset[mode+'Animation'];
-    const source=reduced.matches?poster:animation+(animation.includes('?')?'&':'?')+'play=14';
-    if(img.dataset.renderedTheme===mode&&img.dataset.reduced===String(reduced.matches)&&img.getAttribute('src')===source)return;
-    img.dataset.renderedTheme=mode;img.dataset.reduced=String(reduced.matches);
-    img.onerror=()=>{img.onerror=null;img.src=poster;delete img.dataset.renderedTheme;};
-    // Decode animation on the displayed image, rather than in a detached preloader.
-    img.src=source;
+  function syncArtwork(){document.querySelectorAll('[data-art-layer]').forEach(img=>{
+    const source=reduced.matches?img.dataset.poster:img.dataset.animation;
+    if(img.getAttribute('src')!==source)img.src=source;
+    if(!img.dataset.prepared){img.dataset.prepared='true';img.onerror=()=>{img.onerror=null;img.src=img.dataset.poster;};const ready=()=>{img.dataset.ready='true';};img.addEventListener('load',ready,{once:true});if(img.complete&&img.naturalWidth)ready();img.decode?.().then(ready).catch(()=>{});}
   })}
   function apply(next,persist=false){theme=next;root.dataset.theme=theme;root.style.colorScheme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#000000':'#ffffff');if(persist){preference=theme;try{localStorage.setItem('xun:theme',theme)}catch{}}syncButton();syncArtwork()}
   window.XunTheme={apply,syncButton,syncArtwork,current:()=>theme};apply(theme);

@@ -61,3 +61,5 @@ V16: add a desktop-only third home mosaic row with 12 additional distinct shots,
 V18: remove the resume contact action and directional arrow drawings; restore the centered contact shell; restore project list position and filter before revealing the returned page; stack film project descriptions vertically with software icons; size the works cover with filters so the next section does not peek into the initial viewport.
 
 New icon sources: Adobe Podcast https://podcast.adobe.com/adobe-podcast-favicon.svg ; ChatCut https://chatcut.io/ ; 新片场 https://www.xinpianchang.com/ (their domain favicons retrieved through Google S2). The generic AI voice tool uses a custom microphone UI symbol.
+
+V20: mount and warm both original home animation layers, recolor the running light animation immediately while the night asset loads, and use uniform rounded-square film tool containers. Replace 32 px Xinpianchang and 48 px Jianying icons with the official 512 px App Store artwork (ids 1383153382 and 1458072671). Original animation files remain unchanged.
