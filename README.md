@@ -55,3 +55,5 @@ V14: display theme animations directly on the visible image; extend resume and w
 University logo source (official): https://www.nbt.edu.cn/xqzl/xxbs.htm ; original asset: https://www.nbt.edu.cn/images/LOGO1.png . The original asset is preserved, with CSS displaying its leading circular seal.
 
 V15: fix the narrow desktop opening mosaic by reserving a 340–440 px canvas and arranging 24 distinct screenshots in two staggered rows of 272 × 170 cards. Adjacent rows loop in opposite diagonal directions. Keep a softer fade behind the opening foreground and retain mobile sizing.
+
+V16: add a desktop-only third home mosaic row with 12 additional distinct shots, move the canvas upward by 32 px and broaden its top fade. Preserve the V15 mobile home rows, spacing and motion. Rename the aesthetic and future films across cards, details, related links and page metadata.
