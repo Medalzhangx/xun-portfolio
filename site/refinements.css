@@ -238,3 +238,9 @@ body:has(.project-toolbar) .film-layout{min-height:0;padding-top:0}
 .one-page .site-header{background:var(--paper)}
 .one-page .site-header::before{inset:100% 0 auto 0;height:160px;mask-image:linear-gradient(to bottom,#000f 0%,#000e 16%,#000c 30%,#0008 48%,#0004 66%,#0001 84%,transparent 100%)}
 @media(max-width:520px){.one-page .site-header::before{height:132px}}
+
+/* V28: during cross-page transitions the detail toolbar keeps floating above the header's fade tail, so the back / next buttons are never washed out while the pages swap. */
+.project-toolbar{view-transition-name:project-toolbar}
+::view-transition-group(project-toolbar){z-index:9}
+[data-transition=project]::view-transition-new(project-toolbar){animation:header-in .35s both}
+[data-transition=page]::view-transition-old(project-toolbar){animation:none}
