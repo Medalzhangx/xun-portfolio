@@ -230,3 +230,6 @@ html:has(.resume-gate[open]){overflow:hidden}
 @media print{.resume-download-button,.resume-gate{display:none}}
 
 body:has(.project-toolbar) .film-layout{min-height:0;padding-top:0}
+
+/* V26: load only the active animation layer up front; in light mode keep the night drawing visible until the daytime layer is ready. */
+[data-theme="light"] .home-art:has(>.studio-light:not([data-ready]))>.studio-dark{opacity:1}

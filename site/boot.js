@@ -5,9 +5,13 @@
   let theme=['light','dark'].includes(preference)?preference:system.matches?'dark':'light';
   function syncButton(){document.querySelectorAll('[data-theme-toggle]').forEach(b=>{const label=theme==='dark'?'切换为浅色模式':'切换为深色模式';b.setAttribute('aria-label',label);b.title=label;b.setAttribute('aria-pressed',String(theme==='dark'))})}
   let textureReady;
+  // Phones use the lighter animation variants (half the frames); desktop keeps the full files.
+  const narrow=matchMedia('(max-width:800px)');
+  const artworkSource=img=>reduced.matches?img.dataset.poster:(narrow.matches&&img.dataset.animationMobile)||img.dataset.animation;
+  // Only the layer matching the active theme downloads up front; the other waits for a theme switch or the post-load warm-up.
   function syncArtwork(){document.querySelectorAll('[data-art-layer]').forEach(img=>{
-    const source=reduced.matches?img.dataset.poster:img.dataset.animation;
-    if(img.getAttribute('src')!==source)img.src=source;
+    const source=artworkSource(img),current=img.getAttribute('src');
+    if(img.dataset.artLayer===theme||current){if(current!==source)img.src=source;}
     if(!img.dataset.prepared){img.dataset.prepared='true';img.onerror=()=>{img.onerror=null;img.src=img.dataset.poster;};const ready=()=>{img.dataset.ready='true';};img.addEventListener('load',ready,{once:true});if(img.complete&&img.naturalWidth)ready();img.decode?.().then(ready).catch(()=>{});}
   });
     const art=document.querySelector('.home-art'),day=art?.querySelector('.studio-light');
@@ -18,8 +22,11 @@
   }
   function apply(next,persist=false){theme=next;root.dataset.theme=theme;root.style.colorScheme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#000000':'#ffffff');if(persist){preference=theme;try{localStorage.setItem('xun:theme',theme)}catch{}}syncButton();syncArtwork()}
   window.XunTheme={apply,syncButton,syncArtwork,current:()=>theme};apply(theme);
-  system.addEventListener('change',()=>{if(!preference)apply(system.matches?'dark':'light')});reduced.addEventListener('change',syncArtwork);
+  system.addEventListener('change',()=>{if(!preference)apply(system.matches?'dark':'light')});reduced.addEventListener('change',syncArtwork);narrow.addEventListener('change',syncArtwork);
   addEventListener('storage',e=>{if(e.key==='xun:theme'){preference=e.newValue;apply(['light','dark'].includes(preference)?preference:system.matches?'dark':'light')}});
+  // Desktop warms the inactive layer once idle so a theme switch stays seamless. Phones skip this: the night file alone is 12 MB, and the stylesheet keeps the loaded drawing visible until the other layer arrives.
+  function warmArtwork(){if(!matchMedia('(min-width:801px)').matches||navigator.connection?.saveData)return;document.querySelectorAll('[data-art-layer]').forEach(img=>{if(img.dataset.artLayer!==theme&&!img.getAttribute('src'))img.src=artworkSource(img);});}
+  addEventListener('load',()=>{if('requestIdleCallback'in window)requestIdleCallback(warmArtwork,{timeout:4000});else setTimeout(warmArtwork,2000);},{once:true});
   addEventListener('DOMContentLoaded',()=>{syncButton();syncArtwork()},{once:true});
   const basePath=new URL('.',document.currentScript.src).pathname;
   const route=url=>{const p=new URL(url,location.href);return p.origin===location.origin&&p.pathname.startsWith(basePath)?'/'+p.pathname.slice(basePath.length):null};
