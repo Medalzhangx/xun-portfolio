@@ -1,4 +1,4 @@
-import {animateSpring,createSpring,initializeInertialScroll,clamp} from './spring.js?v=10';
+import {animateSpring,createSpring,initializeInertialScroll,clamp} from './spring.js?v=12';
 const root=document.documentElement,reduce=matchMedia('(prefers-reduced-motion:reduce)');
 const all=(selector,scope=document)=>[...scope.querySelectorAll(selector)],opacity=p=>clamp(p,0,1);
 export function animateLayout(cards,update){for(const card of cards){card.getAnimations().forEach(effect=>effect.cancel());all('.card-media',card).forEach(media=>media.getAnimations().forEach(effect=>effect.cancel()));}update();const visible=cards.filter(card=>!card.hidden);visible.forEach(card=>card.classList.add('is-revealed'));if(reduce.matches)return;visible.forEach((card,index)=>{const delay=Math.min(index*24,96);animateSpring(card,p=>({opacity:.3+.7*opacity(p)}),{delay,duration:440});const media=card.querySelector('.card-media');if(media)animateSpring(media,p=>({transform:'translateY('+10*(1-p)+'px) scale('+(.986+.014*p)+')'}),{delay,stiffness:210,damping:25});});}

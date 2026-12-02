@@ -1,7 +1,8 @@
-import {animateDialog,animateImage,enterPage} from './motion.js?v=10';
-import {initializeFilters} from './filters.js?v=10';
-import {springRailBy} from './spring.js?v=10';
-import { initializeSectionNavigation } from './navigation.js?v=11';
+import './cover-motion.js?v=12';
+import {animateDialog,animateImage,enterPage} from './motion.js?v=12';
+import {initializeFilters} from './filters.js?v=12';
+import {springRailBy} from './spring.js?v=12';
+import { initializeSectionNavigation } from './navigation.js?v=12';
 const $$=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
 const $=(selector,root=document)=>root.querySelector(selector);
 const siteBase=window.XunSite?.basePath||new URL('.',import.meta.url).pathname;

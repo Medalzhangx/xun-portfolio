@@ -38,3 +38,12 @@ V10 refinements: vertical navigation selection, viewport-safe hero, white light 
 Grid background Figma screenshot: https://www.figma.com/pt-br/ai/our-approach/ (official Figma product interface). Other grid images and software icons reuse existing portfolio assets.
 
 V11: add a stronger home grid backdrop, increase collage visibility, and restore a horizontal spring navigation indicator.
+
+
+V12: fixed detail-page navigation, a filled screenshot mosaic ending at the opening illustration, seamless works screenshot loops and fading software-icon loops. Reduced motion stops decorative loops.
+
+Additional screenshot sources:
+- Photoshop: https://adobe.design/ideas/introducing-spectrum-2
+- Adobe Firefly: https://helpx.adobe.com/firefly/web/unified-generation-and-editing-experience/generate-and-edit-content.html
+- ComfyDeploy / ComfyUI: https://docs.comfydeploy.com/docs/introduction
+Existing portfolio images remain the user's work; software screenshots are background product references.

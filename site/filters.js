@@ -1,6 +1,6 @@
-import {normalizeFilter,matchesFilter,filterState} from './filter-model.js?v=10';
-import {animateLayout} from './motion.js?v=10';
-import {stopScrollSpring} from './spring.js?v=10';
+import {normalizeFilter,matchesFilter,filterState} from './filter-model.js?v=12';
+import {animateLayout} from './motion.js?v=12';
+import {stopScrollSpring} from './spring.js?v=12';
 export function initializeFilters(){
  const filters=document.querySelector('[data-work-filters]');if(!filters)return;
  const cards=[...document.querySelectorAll('[data-project]')],buttons=[...filters.querySelectorAll('[data-filter]')];

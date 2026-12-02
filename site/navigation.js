@@ -1,4 +1,4 @@
-import {createSpring,springScrollTo,stopScrollSpring} from './spring.js?v=10';
+import {createSpring,springScrollTo,stopScrollSpring} from './spring.js?v=12';
 function createIndicator(nav,links){
  const indicator=document.createElement('span');indicator.className='nav-indicator';indicator.setAttribute('aria-hidden','true');nav.append(indicator);let initialized=false;
  const spring=createSpring({x:0,width:40},({x,width})=>{indicator.style.transform='translate3d('+x+'px,0,0)';indicator.style.width=width+'px';},{stiffness:230,damping:28});
