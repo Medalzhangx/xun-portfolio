@@ -6,7 +6,7 @@
 
 ## 目录
 
-- `site/`：较小的网页、脚本、样式、图片、字体和 PDF 原文件。
+- `site/`：较小的网页、脚本、样式、图片、字体和加密简历文件。
 - `source-chunks/`：大文件按原始字节分块保存，默认每块 2 MiB；不改变或重新编码媒体。
 - `source-manifest.json`：所有最终文件及分块的路径、大小、SHA-256 和 Git blob SHA。
 - `tools/build_site.py`：仅使用 Python 标准库，校验并重建完整网站。
@@ -67,3 +67,5 @@ V20: mount and warm both original home animation layers, recolor the running lig
 V21: remove the static night poster from behind the transparent animation to prevent ghosted hands; let filled tool icons occupy their complete rounded-square frames without an added white surround. Only the transparent monochrome OpenAI mark retains a contrast surface.
 
 V22: preload and decode the crayon texture with the daytime illustration before revealing it; consolidate the duplicated future-artist project section and restore its three tool icons; move each project’s return and next links into a fixed top toolbar below the primary header, removing the bottom project navigation.
+
+V25: center the resume action beside the full advantage copy; password-gated browser decryption of the encrypted resume; move the detail fade to the toolbar and reserve initial clearance. No plaintext PDF or download password is shipped in the current source tree. Earlier public Git history is unchanged.

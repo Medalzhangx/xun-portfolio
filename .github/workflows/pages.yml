@@ -78,8 +78,14 @@ jobs:
                   assert status == 206 and headers.get('Content-Range', '').startswith('bytes 0-1023/'), name
                   assert len(body) == 1024 and b'ftyp' in body[:32], name
                   print('PASS video range', name)
-              status, headers, body = get('assets/XUN_个人信息与技能.pdf', {'Range': 'bytes=0-15'}, 16)
-              assert status in (200, 206) and body.startswith(b'%PDF-'), 'Resume PDF'
+              status, headers, body = get('assets/resume-protected.bin', {'Range': 'bytes=0-15'}, 16)
+              assert status in (200, 206) and body.startswith(b'XUNPDF01'), 'Encrypted resume'
+              try:
+                  get('assets/XUN_个人信息与技能.pdf', limit=16)
+              except HTTPError as error:
+                  assert error.code == 404, 'Old resume must not be public'
+              else:
+                  raise AssertionError('Plaintext resume is still public')
               try:
                   get('__xun_not_found__/', limit=250000)
               except HTTPError as error:
