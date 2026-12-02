@@ -1,11 +1,11 @@
 {
   "format": 1,
   "chunk_size": 2097152,
-  "prepared_at_utc": "2026-12-02T05:12:06+00:00",
+  "prepared_at_utc": "2026-12-02T05:58:44+00:00",
   "source_metadata": {
     "project": "XUN Portfolio",
     "source_commit": null,
-    "exported_at_utc": "2026-12-02T05:12:05.192037+00:00",
+    "exported_at_utc": "2026-12-02T05:58:43.311755+00:00",
     "origin": "https://zyx20050706-commits.github.io",
     "base_path": "/xun-portfolio/",
     "site_url": "https://zyx20050706-commits.github.io/xun-portfolio/",
@@ -16,9 +16,9 @@
     "excluded_files": [
       "_headers"
     ],
-    "source_base_commit": "e0b6a0ff4134b80445c5c9c540ba8494dd10249f",
-    "release_version": "V18",
-    "frontend_bytes": 182825660
+    "source_base_commit": "fd36a5bcdd71c65356918495bedeb26c93164b68",
+    "release_version": "V19",
+    "frontend_bytes": 182828959
   },
   "files": [
     {
@@ -40,8 +40,8 @@
     {
       "path": "SHA256SUMS",
       "size": 14113,
-      "sha256": "84fd2cc4b2c410b8eb3d01b6e0652ac1496410960b51a4776a1482f8ca96be65",
-      "git_blob_sha": "42ae77b3b95fe806e170c922f8d9f0c32464fff8",
+      "sha256": "13bff5c46745d3a4d4c76a9bccefb0fada0b8e221dcd88a6ff97165626a2c3c0",
+      "git_blob_sha": "7e821b6be0c7eca16f7190c34f1ff9859be0aea5",
       "storage": "file",
       "source": "site/SHA256SUMS"
     },
@@ -1534,8 +1534,8 @@
     {
       "path": "deployment-meta.json",
       "size": 529,
-      "sha256": "018a3672d5b522d63df52c03bb77296af6d3541b45b7066759f3374dad77d06a",
-      "git_blob_sha": "c06b2e7f4c7ab3d0789cad3a32fccaac952ec2d9",
+      "sha256": "2b4ae189ee0f9170033ed267c6fe944393401dd85d93e05ce66aa7815dfac9ec",
+      "git_blob_sha": "9918863746ecc710f7c1f0a3dce411c3ea294026",
       "storage": "file",
       "source": "site/deployment-meta.json"
     },
@@ -1677,9 +1677,9 @@
     },
     {
       "path": "works/aesthetic/index.html",
-      "size": 7704,
-      "sha256": "8b325c91e51cb12507155d9e83e4700913b90302748b2b851f72c5360881b2fc",
-      "git_blob_sha": "7a52497e7e9a7175e7a3ce62d398373f31a52d31",
+      "size": 9339,
+      "sha256": "70202c0a25034058348fa3908d3ffc5cd715632d530be5b95485cef6521a4ac0",
+      "git_blob_sha": "b1e5642aaeed3bbf7b199445129487f1a7389b99",
       "storage": "file",
       "source": "site/works/aesthetic/index.html"
     },
@@ -1765,9 +1765,9 @@
     },
     {
       "path": "works/vr/index.html",
-      "size": 7478,
-      "sha256": "329c8701366a8a91a15c31bab5b51e0970966f57b8e3924307780584cfddbdcd",
-      "git_blob_sha": "4384d82f85a64e8ab62376e339a212708de9253f",
+      "size": 9142,
+      "sha256": "b07e5f87eee379aa8f1ce8b23c4f1c8949dbc9ea71cf3467515c40ab6a0c7dc4",
+      "git_blob_sha": "f0b53e285d58dcec91ec74eed7ce714f0bcf2e68",
       "storage": "file",
       "source": "site/works/vr/index.html"
     }
