@@ -4,11 +4,18 @@
   let preference;try{preference=localStorage.getItem('xun:theme')}catch{}
   let theme=['light','dark'].includes(preference)?preference:system.matches?'dark':'light';
   function syncButton(){document.querySelectorAll('[data-theme-toggle]').forEach(b=>{const label=theme==='dark'?'切换为浅色模式':'切换为深色模式';b.setAttribute('aria-label',label);b.title=label;b.setAttribute('aria-pressed',String(theme==='dark'))})}
+  let textureReady;
   function syncArtwork(){document.querySelectorAll('[data-art-layer]').forEach(img=>{
     const source=reduced.matches?img.dataset.poster:img.dataset.animation;
     if(img.getAttribute('src')!==source)img.src=source;
     if(!img.dataset.prepared){img.dataset.prepared='true';img.onerror=()=>{img.onerror=null;img.src=img.dataset.poster;};const ready=()=>{img.dataset.ready='true';};img.addEventListener('load',ready,{once:true});if(img.complete&&img.naturalWidth)ready();img.decode?.().then(ready).catch(()=>{});}
-  })}
+  });
+    const art=document.querySelector('.home-art'),day=art?.querySelector('.studio-light');
+    if(art&&day&&!art.dataset.dayReady){
+      if(!textureReady){const texture=new Image();texture.src=new URL('assets/home/red-crayon.webp',document.currentScript?.src||new URL('boot.js',location.href)).href;textureReady=texture.decode().catch(()=>{});}
+      Promise.all([textureReady,day.decode().catch(()=>{})]).then(()=>requestAnimationFrame(()=>{art.dataset.dayReady='true';}));
+    }
+  }
   function apply(next,persist=false){theme=next;root.dataset.theme=theme;root.style.colorScheme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#000000':'#ffffff');if(persist){preference=theme;try{localStorage.setItem('xun:theme',theme)}catch{}}syncButton();syncArtwork()}
   window.XunTheme={apply,syncButton,syncArtwork,current:()=>theme};apply(theme);
   system.addEventListener('change',()=>{if(!preference)apply(system.matches?'dark':'light')});reduced.addEventListener('change',syncArtwork);

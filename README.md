@@ -65,3 +65,5 @@ New icon sources: Adobe Podcast https://podcast.adobe.com/adobe-podcast-favicon.
 V20: mount and warm both original home animation layers, recolor the running light animation immediately while the night asset loads, and use uniform rounded-square film tool containers. Replace 32 px Xinpianchang and 48 px Jianying icons with the official 512 px App Store artwork (ids 1383153382 and 1458072671). Original animation files remain unchanged.
 
 V21: remove the static night poster from behind the transparent animation to prevent ghosted hands; let filled tool icons occupy their complete rounded-square frames without an added white surround. Only the transparent monochrome OpenAI mark retains a contrast surface.
+
+V22: preload and decode the crayon texture with the daytime illustration before revealing it; consolidate the duplicated future-artist project section and restore its three tool icons; move each project’s return and next links into a fixed top toolbar below the primary header, removing the bottom project navigation.
