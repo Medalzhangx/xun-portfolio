@@ -49,3 +49,7 @@ Additional screenshot sources:
 Existing portfolio images remain the user's work; software screenshots are background product references.
 
 V13: staggered screenshot rows move continuously along a rotated plane on the home cover, with reduced opacity and top/bottom fades. Software icon loops have moved from the skills content into the resume cover, replacing its screenshot backdrop.
+
+V14: display theme animations directly on the visible image; extend resume and works cover backdrops to the viewport edges; add the official NBT university seal before the school name; curate 24 different portfolio shots in two disjoint seamless rows.
+
+University logo source (official): https://www.nbt.edu.cn/xqzl/xxbs.htm ; original asset: https://www.nbt.edu.cn/images/LOGO1.png . The original asset is preserved, with CSS displaying its leading circular seal.

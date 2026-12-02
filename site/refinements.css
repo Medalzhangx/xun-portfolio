@@ -103,3 +103,17 @@ body:not(.one-page) :is(a,button,input,select,textarea,[tabindex]){scroll-margin
 @media(max-width:800px){.home-grid-plane{width:calc(100% + 400px);left:-200px;gap:12px}.home-grid-plane .marquee-row{height:125px}.home-grid-plane .collage-tile{width:202px;height:125px}.home-diagonal-row:nth-child(2){translate:-108px 0}}
 @media(max-width:520px){.module-home>.home-design-grid{inset-inline:-14px;opacity:.27}.home-grid-plane{transform:translateY(-50%) rotate(-14deg)}.module-resume .resume-hero.grid-cover>.resume-icons-backdrop{inset:-12px -16px;opacity:.27}}
 @media(prefers-reduced-motion:reduce){.home-grid-plane .marquee-track{animation:none!important}}
+
+/* V14: full-viewport cover backdrops and a clean animated-image compositor. */
+.module-home .home-art{filter:none}
+.module-resume .resume-hero.grid-cover,.module-works .page-title.grid-cover{overflow:visible;border-radius:0}
+.module-resume .resume-hero.grid-cover>.resume-icons-backdrop{left:50%;right:auto;width:100vw;transform:translateX(-50%);mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000b 65%,transparent 100%)}
+.module-resume .resume-hero.grid-cover:after,.module-works .page-title.grid-cover:after{left:50%;right:auto;width:100vw;transform:translateX(-50%)}
+.module-works .page-title.grid-cover>.works-backdrop{left:50%;right:auto;width:100vw;transform:translateX(-50%);border-radius:0;mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 82%,transparent 100%)}
+.works-backdrop [data-background-shot="projects/ip/story-poster.webp"] img{object-position:50% 72%}
+.works-backdrop [data-background-shot="projects/ui/statistics.webp"] img{object-position:50% 24%}
+.education-school{display:flex;align-items:center;gap:16px}
+.education-school>span:last-child{min-width:0}
+.university-mark{display:block;flex:none;width:56px;height:56px;overflow:hidden;border-radius:50%;background:#fff}
+.university-mark img{display:block;height:100%;width:auto;max-width:none}
+@media(max-width:520px){.education-school{gap:12px}.university-mark{width:46px;height:46px}}
