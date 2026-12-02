@@ -244,3 +244,7 @@ body:has(.project-toolbar) .film-layout{min-height:0;padding-top:0}
 ::view-transition-group(project-toolbar){z-index:9}
 [data-transition=project]::view-transition-new(project-toolbar){animation:header-in .35s both}
 [data-transition=page]::view-transition-old(project-toolbar){animation:none}
+
+/* V29: shorter fade tails below the navigation, so the home headline is never washed out on phones, tablets and short windows. */
+.one-page .site-header::before{height:128px}
+@media(max-width:800px){.one-page .site-header::before{height:72px;mask-image:linear-gradient(to bottom,#000 0%,#000a 18%,#0005 40%,#0002 62%,#0001 82%,transparent 100%)}}
