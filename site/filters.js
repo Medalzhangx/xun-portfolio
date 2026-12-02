@@ -10,15 +10,24 @@ export function initializeFilters(){
  addEventListener('popstate',()=>{selected=read();cards.forEach(card=>card.getAnimations().forEach(animation=>animation.cancel()));render();cards.filter(card=>!card.hidden).forEach(card=>card.classList.add('is-revealed'));});
 
  cards.forEach(card=>card.addEventListener('click',()=>{
-   const saved={url:location.pathname+location.search+'#works',scrollY,layout:'one-page-v9'};
+   const saved={url:location.pathname+location.search+'#works',scrollY,layout:'one-page-v9',slug:card.dataset.project,offset:Math.round(card.getBoundingClientRect().top)};
    sessionStorage.setItem('xun:works',JSON.stringify(saved));history.replaceState({...history.state,xunWorks:saved},'');
  }));render();
- const restore=async saved=>{
-   if(!saved||!Number.isFinite(saved.scrollY))return;
-   await document.fonts?.ready;
+ // The list position is anchored to the card the visitor opened (its distance from the viewport top when clicked), so it survives layout shifts; the absolute scroll position is only a fallback.
+ const targetFor=saved=>{
+   const card=saved.slug&&cards.find(card=>card.dataset.project===saved.slug);
+   if(card&&!card.hidden&&Number.isFinite(saved.offset))return Math.max(0,Math.round(card.getBoundingClientRect().top+scrollY-saved.offset));
+   return Number.isFinite(saved.scrollY)?Math.max(0,Math.round(saved.scrollY)):null;
+ };
+ const restore=saved=>{
+   const top=targetFor(saved);if(top===null)return;
    stopScrollSpring();
    document.querySelectorAll('.motion-section').forEach(section=>{section.classList.add('is-revealed');section.getAnimations().forEach(a=>a.cancel());});
-   requestAnimationFrame(()=>{scrollTo({top:saved.scrollY,behavior:'instant'});requestAnimationFrame(()=>window.XunReturn?.finish());});
+   // Restore before the first paint and reveal at once, so the returned page never shows a blank frame while waiting.
+   scrollTo({top,behavior:'instant'});window.XunReturn?.finish();
+   // Re-anchor silently once fonts (and the rest of the page) are in, but only if the visitor has not scrolled meanwhile.
+   let current=top;const realign=()=>{if(Math.abs(scrollY-current)>2)return;const again=targetFor(saved);if(again!==null&&Math.abs(again-current)>2){scrollTo({top:again,behavior:'instant'});current=again}};
+   document.fonts?.ready.then(realign);addEventListener('load',realign,{once:true});
  };
  if(window.XunReturn?.saved)restore(window.XunReturn.saved);
  addEventListener('pageshow',event=>{if(event.persisted&&history.state?.xunWorks)restore(history.state.xunWorks);});
