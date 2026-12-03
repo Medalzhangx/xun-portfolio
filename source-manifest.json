@@ -1,11 +1,11 @@
 {
   "format": 1,
   "chunk_size": 2097152,
-  "prepared_at_utc": "2026-12-03T06:32:36+00:00",
+  "prepared_at_utc": "2026-12-03T06:42:02+00:00",
   "source_metadata": {
     "project": "XUN Portfolio",
     "source_commit": null,
-    "exported_at_utc": "2026-12-03T06:32:35.143608+00:00",
+    "exported_at_utc": "2026-12-03T06:42:01.310343+00:00",
     "origin": "https://zyx20050706-commits.github.io",
     "base_path": "/xun-portfolio/",
     "site_url": "https://zyx20050706-commits.github.io/xun-portfolio/",
@@ -16,9 +16,9 @@
     "excluded_files": [
       "_headers"
     ],
-    "source_base_commit": "8857187b34683b18b7bebf370a4cb59a6a0a7929",
-    "release_version": "V31",
-    "frontend_bytes": 189004701
+    "source_base_commit": "19199dd08e13a7190d1addbc3c38c7b4bab9aee4",
+    "release_version": "V32",
+    "frontend_bytes": 189005397
   },
   "files": [
     {
@@ -40,8 +40,8 @@
     {
       "path": "SHA256SUMS",
       "size": 14837,
-      "sha256": "ef67f8e0a44ff239affcc2f391dfcf3525a6ff64acf38c41b3705e9a8b016dd8",
-      "git_blob_sha": "4bb909e33f2eb53b5f97847f6b5eccd13d7c6bba",
+      "sha256": "febde39578c39284d7a6820a4095a465d9a78bf0f3073fd9e46115a88143e03c",
+      "git_blob_sha": "91edab949572f76c8361302e66b95eb624028093",
       "storage": "file",
       "source": "site/SHA256SUMS"
     },
@@ -675,9 +675,9 @@
     },
     {
       "path": "assets/resume-protected.bin",
-      "size": 97631,
-      "sha256": "78b227327dca2245dc2ccb24f42694a482f05a1a9548b05685d7fbd5de155037",
-      "git_blob_sha": "6be5b9ba5fbdb9f9e35b52aa75e160f2b3f4adab",
+      "size": 98327,
+      "sha256": "02b8e4cee22a4006083d3253f32cd92dab26b71825f5c82b2825dd90024d1703",
+      "git_blob_sha": "b1a1088af7747149b64055536c07502186f21e31",
       "storage": "file",
       "source": "site/assets/resume-protected.bin"
     },
@@ -1600,8 +1600,8 @@
     {
       "path": "deployment-meta.json",
       "size": 529,
-      "sha256": "f4343f289f48e3ec1cd1d2b436f9bdb0db8e3d655db2c078ade7d6a93b468a6b",
-      "git_blob_sha": "1d610e886dd3994e8e8366e730f47765a25e266e",
+      "sha256": "823ca69de09cbdacd963c21ab37f7948581f1a4a536db0b411027cdc82d42e22",
+      "git_blob_sha": "4c927da4c319043743233289e32e7ff1c24513c0",
       "storage": "file",
       "source": "site/deployment-meta.json"
     },
@@ -1648,8 +1648,8 @@
     {
       "path": "index.html",
       "size": 51122,
-      "sha256": "378aa624807de7b69a81f34ad392227107120962e04fa501c41da36ad26d1c82",
-      "git_blob_sha": "dd3ec4281040eb5a839ab0e73cb2c57c686f010f",
+      "sha256": "6c4dba02f8e06b02957be4132ad69848d739305c2bea2bfc164925ae3332721e",
+      "git_blob_sha": "dbc9b2480ee20f6d18fbf823f7da47ef4ddbc08e",
       "storage": "file",
       "source": "site/index.html"
     },
@@ -1712,8 +1712,8 @@
     {
       "path": "resume-gate.js",
       "size": 3366,
-      "sha256": "c2f18f701ff2f4ca41cff1231963694a0a588482905c245b47e2199e331bf2f5",
-      "git_blob_sha": "05cfc82343cb3e5ea87fe3e972276e23a679ee2d",
+      "sha256": "43a8db8fa00a9be26d1d83467a6ef720d2f16a67aaba9c8c2a5e35467914ab54",
+      "git_blob_sha": "3bdad360e901ab69aa6ced5b0327eb8e95ad2f26",
       "storage": "file",
       "source": "site/resume-gate.js"
     },

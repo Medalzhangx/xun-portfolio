@@ -30,7 +30,7 @@ if(gate&&opener){
   let stage='network';
   try{
    if(!window.crypto?.subtle)throw new Error('unsupported');
-   const response=await fetch(new URL('assets/resume-protected.bin?v=31',import.meta.url),{cache:'no-store'});
+   const response=await fetch(new URL('assets/resume-protected.bin?v=32',import.meta.url),{cache:'no-store'});
    if(!response.ok)throw new Error('network');
    const payload=new Uint8Array(await response.arrayBuffer());
    if(new TextDecoder().decode(payload.slice(0,8))!=='XUNPDF01')throw new Error('format');
