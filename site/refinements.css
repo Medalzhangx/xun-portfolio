@@ -248,3 +248,7 @@ body:has(.project-toolbar) .film-layout{min-height:0;padding-top:0}
 /* V29: shorter fade tails below the navigation, so the home headline is never washed out on phones, tablets and short windows. */
 .one-page .site-header::before{height:128px}
 @media(max-width:800px){.one-page .site-header::before{height:72px;mask-image:linear-gradient(to bottom,#000 0%,#000a 18%,#0005 40%,#0002 62%,#0001 82%,transparent 100%)}}
+
+/* V33: full original project PDFs open in a dedicated browser tab. */
+.project-document-action{margin-top:28px}.project-document-action .pill{min-height:48px;font-size:16px;padding:12px 24px}
+@media(max-width:520px){.project-document-action{margin-top:22px}.project-document-action .pill{min-height:46px;padding:11px 22px}}
