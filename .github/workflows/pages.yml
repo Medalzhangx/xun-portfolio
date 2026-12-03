@@ -61,6 +61,9 @@ jobs:
                   status, headers, body = get(route)
                   assert status == 200 and 'text/html' in headers.get('Content-Type', ''), route
                   assert prefix + b'boot.js' in body, 'Incorrect project page: ' + route
+                  page_url = (base + route).encode()
+                  assert b'<link rel="canonical" href="' + page_url + b'"' in body, 'Incorrect canonical URL: ' + route
+                  assert b'<meta property="og:url" content="' + page_url + b'"' in body, 'Incorrect sharing URL: ' + route
                   if route == '':
                       assert b'data-one-page' in body and body.count(b'data-site-section') == 4, 'Continuous primary sections'
                       for section in ('home', 'resume', 'works', 'contact'):
@@ -69,6 +72,10 @@ jobs:
                   if route in ('works/', 'resume/', 'contact/'):
                       assert b'data-section-redirect' in body, 'Missing legacy redirect: ' + route
                   print('PASS public page', route or '/')
+              for filename in ('sitemap.xml', 'robots.txt'):
+                  status, headers, body = get(filename)
+                  assert status == 200 and base.encode() in body, 'Incorrect site URL: ' + filename
+                  print('PASS site URL', filename)
               for filename in ('navigation.js', 'section-redirect.js', 'sections.css', 'interface.css'):
                   status, headers, body = get(filename)
                   assert status == 200 and len(body) > 100, 'Missing interface file: ' + filename

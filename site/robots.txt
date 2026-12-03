@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /xun-portfolio/
-Sitemap: https://zyx20050706-commits.github.io/xun-portfolio/sitemap.xml
+Sitemap: https://medalzhangx.github.io/xun-portfolio/sitemap.xml

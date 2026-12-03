@@ -1,6 +1,6 @@
 # 勋的作品集
 
-网站地址：<https://zyx20050706-commits.github.io/xun-portfolio/>
+网站地址：<https://medalzhangx.github.io/xun-portfolio/>
 
 这是个人作品集的 GitHub Pages 源仓库。首页、简历、作品和联系在同一个连续长页中，通过吸顶导航定位；11 个作品详情保留独立页面。保留原始手绘动画、深浅模式、PDF 和全部作品视频。旧主页面链接自动跳到相应模块。仓库采用静态网页，网站运行时无需后端或数据库。
 
